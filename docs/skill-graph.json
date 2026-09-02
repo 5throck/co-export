@@ -1,0 +1,1665 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "agent-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "api-documentation",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "customs-duty-drawback-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "customs-duty-drawback-workflow",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "decision-record",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "documentation-writing",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "evidence-ledger",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "explain-me",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "export-control-compliance-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "export-control-screening",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "foreign-regulation-monitoring",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "foreign-regulatory-intelligence-analyst",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "fta-origin-analyst",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "fta-origin-determination",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "gateguard",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "halal-certification-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "halal-certification-workflow",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "handbook",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "handbook-sync-audit",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "hs-classification-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "hs-classification-workflow",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "i18n-audit",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "i18n-formatting",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "i18n-layout",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "i18n-locale-config",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "i18n-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "k-dart",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "k-kosis",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "k-law",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "k-opendata",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "landed-cost-calculation",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "logistics-coordination",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "logistics-coordinator",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "market-entry-strategist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "market-entry-strategy",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "meeting-facilitation",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.certification_requirements",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.classification_groundwork",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.document_set",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.drawback_positioning",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.export_control_clearance",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.export_control_precheck",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.fta_opportunity_scan",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.halal_market_requirements",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.hs_classification",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.landed_cost_model",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.lane_optimization_plan",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.market_entry_assessment",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.market_expansion_plan",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.origin_determination",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.regulatory_landscape",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "output_type.shipment_plan",
+      "type": "output_type",
+      "layer": "L3"
+    },
+    {
+      "id": "pm",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "procedure.co-export.compliance-determination",
+      "type": "procedure",
+      "layer": "L3"
+    },
+    {
+      "id": "procedure.co-export.export-shipment-compliance",
+      "type": "procedure",
+      "layer": "L3"
+    },
+    {
+      "id": "procedure.co-export.market-entry-assessment",
+      "type": "procedure",
+      "layer": "L3"
+    },
+    {
+      "id": "procedure.co-export.post-delivery-optimization",
+      "type": "procedure",
+      "layer": "L3"
+    },
+    {
+      "id": "procedure.co-export.shipment-execution",
+      "type": "procedure",
+      "layer": "L3"
+    },
+    {
+      "id": "project-review",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "research-analysis",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "roo-qualification-worksheet",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "script-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "security-scan",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "skill-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "standup-synthesizer",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "sync",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "team-builder",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "trade-documentation-checklist",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "trade-documentation-specialist",
+      "type": "agent",
+      "layer": "L3"
+    },
+    {
+      "id": "translate",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "update-bun-packages",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "validate-docs-links",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "zod-contract-gate",
+      "type": "skill",
+      "layer": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "type": "composes_with",
+      "from": "agent-lifecycle-manager",
+      "to": "skill-lifecycle-manager",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/agent-lifecycle-manager/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "customs-duty-drawback-workflow",
+      "to": "customs-duty-drawback-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/customs-duty-drawback-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "requires",
+      "from": "customs-duty-drawback-workflow",
+      "to": "hs-classification-workflow",
+      "source": "prerequisites",
+      "provenance": {
+        "file": "skills/customs-duty-drawback-workflow/SKILL.md",
+        "field": "prerequisites"
+      }
+    },
+    {
+      "type": "follows",
+      "from": "customs-duty-drawback-workflow",
+      "to": "landed-cost-calculation",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/customs-duty-drawback-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "decision-record",
+      "to": "evidence-ledger",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "documentation-writing",
+      "to": "team-builder",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/documentation-writing/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "evidence-ledger",
+      "to": "decision-record",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "export-control-screening",
+      "to": "export-control-compliance-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/export-control-compliance-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "export-control-screening",
+      "to": "fta-origin-determination",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 4
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "export-control-screening",
+      "to": "halal-certification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 5
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "export-control-screening",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "export-control-screening",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "export-control-screening",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "produces",
+      "from": "export-control-screening",
+      "to": "output_type.export_control_clearance",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "export-control-screening",
+      "to": "output_type.export_control_precheck",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "composes_with",
+      "from": "export-control-screening",
+      "to": "roo-qualification-worksheet",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/export-control-screening/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "follows",
+      "from": "foreign-regulation-monitoring",
+      "to": "export-control-screening",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/foreign-regulation-monitoring/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "foreign-regulation-monitoring",
+      "to": "foreign-regulatory-intelligence-analyst",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/foreign-regulatory-intelligence-analyst.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "foreign-regulation-monitoring",
+      "to": "fta-origin-determination",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/foreign-regulation-monitoring/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "foreign-regulation-monitoring",
+      "to": "halal-certification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/foreign-regulation-monitoring/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "foreign-regulation-monitoring",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/foreign-regulation-monitoring/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "produces",
+      "from": "foreign-regulation-monitoring",
+      "to": "output_type.regulatory_landscape",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "used_by",
+      "from": "fta-origin-determination",
+      "to": "fta-origin-analyst",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/fta-origin-analyst.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "fta-origin-determination",
+      "to": "halal-certification-workflow",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/fta-origin-determination/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "requires",
+      "from": "fta-origin-determination",
+      "to": "hs-classification-workflow",
+      "source": "prerequisites",
+      "provenance": {
+        "file": "skills/fta-origin-determination/SKILL.md",
+        "field": "prerequisites"
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "fta-origin-determination",
+      "to": "logistics-coordination",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/fta-origin-determination/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "fta-origin-determination",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/fta-origin-determination/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "produces",
+      "from": "fta-origin-determination",
+      "to": "output_type.fta_opportunity_scan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "fta-origin-determination",
+      "to": "output_type.origin_determination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "fta-origin-determination",
+      "to": "trade-documentation-checklist",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/fta-origin-determination/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "halal-certification-workflow",
+      "to": "export-control-screening",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/halal-certification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "halal-certification-workflow",
+      "to": "halal-certification-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/halal-certification-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "halal-certification-workflow",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/halal-certification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "requires",
+      "from": "halal-certification-workflow",
+      "to": "hs-classification-workflow",
+      "source": "prerequisites",
+      "provenance": {
+        "file": "skills/halal-certification-workflow/SKILL.md",
+        "field": "prerequisites"
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "halal-certification-workflow",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/halal-certification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "produces",
+      "from": "halal-certification-workflow",
+      "to": "output_type.certification_requirements",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "halal-certification-workflow",
+      "to": "output_type.halal_market_requirements",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "references",
+      "from": "handbook-sync-audit",
+      "to": "handbook",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "handbook-sync-audit",
+      "to": "project-review",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "handbook-sync-audit",
+      "to": "validate-docs-links",
+      "source": "prose"
+    },
+    {
+      "type": "follows",
+      "from": "hs-classification-workflow",
+      "to": "fta-origin-determination",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "hs-classification-workflow",
+      "to": "hs-classification-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/hs-classification-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "hs-classification-workflow",
+      "to": "landed-cost-calculation",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 5
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "hs-classification-workflow",
+      "to": "logistics-coordination",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "hs-classification-workflow",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 4
+      }
+    },
+    {
+      "type": "produces",
+      "from": "hs-classification-workflow",
+      "to": "output_type.classification_groundwork",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "hs-classification-workflow",
+      "to": "output_type.hs_classification",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "hs-classification-workflow",
+      "to": "output_type.hs_classification",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "hs-classification-workflow",
+      "to": "roo-qualification-worksheet",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "hs-classification-workflow",
+      "to": "trade-documentation-checklist",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/hs-classification-workflow/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "i18n-audit",
+      "to": "i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-audit",
+      "to": "i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-audit",
+      "to": "i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "i18n-audit",
+      "to": "i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 3
+      }
+    },
+    {
+      "type": "references",
+      "from": "i18n-formatting",
+      "to": "i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-formatting",
+      "to": "i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "i18n-formatting",
+      "to": "i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "i18n-formatting",
+      "to": "translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-layout",
+      "to": "i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-layout",
+      "to": "i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "i18n-layout",
+      "to": "i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "i18n-layout",
+      "to": "translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-locale-config",
+      "to": "i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-locale-config",
+      "to": "i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "i18n-locale-config",
+      "to": "i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "i18n-locale-config",
+      "to": "translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "i18n-audit",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "k-dart",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "k-kosis",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "k-law",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "i18n-specialist",
+      "to": "translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "k-kosis",
+      "to": "k-dart",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "k-kosis",
+      "to": "k-law",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-opendata",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-opendata/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-opendata",
+      "to": "k-dart",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "k-opendata",
+      "to": "k-kosis",
+      "source": "prose"
+    },
+    {
+      "type": "relates_to",
+      "from": "k-opendata",
+      "to": "k-kosis",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/k-opendata/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-opendata",
+      "to": "k-law",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-opendata",
+      "to": "landed-cost-calculation",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-opendata/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "k-opendata",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-opendata/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "landed-cost-calculation",
+      "to": "customs-duty-drawback-workflow",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "landed-cost-calculation",
+      "to": "fta-origin-determination",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "landed-cost-calculation",
+      "to": "hs-classification-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/hs-classification-specialist.md",
+        "field": "required_skills",
+        "index": 1
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "landed-cost-calculation",
+      "to": "hs-classification-workflow",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/landed-cost-calculation/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "landed-cost-calculation",
+      "to": "hs-classification-workflow",
+      "source": "prose"
+    },
+    {
+      "type": "requires",
+      "from": "landed-cost-calculation",
+      "to": "hs-classification-workflow",
+      "source": "prerequisites",
+      "provenance": {
+        "file": "skills/landed-cost-calculation/SKILL.md",
+        "field": "prerequisites"
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "landed-cost-calculation",
+      "to": "logistics-coordination",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/landed-cost-calculation/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "landed-cost-calculation",
+      "to": "logistics-coordination",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "landed-cost-calculation",
+      "to": "logistics-coordinator",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/logistics-coordinator.md",
+        "field": "required_skills",
+        "index": 1
+      }
+    },
+    {
+      "type": "produces",
+      "from": "landed-cost-calculation",
+      "to": "output_type.landed_cost_model",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "references",
+      "from": "landed-cost-calculation",
+      "to": "roo-qualification-worksheet",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "logistics-coordination",
+      "to": "landed-cost-calculation",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/logistics-coordination/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "logistics-coordination",
+      "to": "logistics-coordinator",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/logistics-coordinator.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "logistics-coordination",
+      "to": "market-entry-strategy",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/logistics-coordination/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "produces",
+      "from": "logistics-coordination",
+      "to": "output_type.shipment_plan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "market-entry-strategy",
+      "to": "foreign-regulation-monitoring",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/market-entry-strategy/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "market-entry-strategy",
+      "to": "market-entry-strategist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/market-entry-strategist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "produces",
+      "from": "market-entry-strategy",
+      "to": "output_type.market_expansion_plan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "references",
+      "from": "meeting-facilitation",
+      "to": "project-review",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "meeting-facilitation",
+      "to": "team-builder",
+      "source": "prose"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "export-control-compliance-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "export-control-screening",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "fta-origin-analyst",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "halal-certification-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "halal-certification-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "hs-classification-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "hs-classification-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "output_type.origin_determination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "enables",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "procedure.co-export.export-shipment-compliance",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "procedure.co-export.market-entry-assessment",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "roo-qualification-worksheet",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "fta-origin-analyst",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "fta-origin-determination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "hs-classification-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "hs-classification-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "logistics-coordination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "logistics-coordinator",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "output_type.document_set",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "trade-documentation-checklist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "trade-documentation-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "export-control-compliance-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "export-control-screening",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "foreign-regulation-monitoring",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "foreign-regulatory-intelligence-analyst",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "fta-origin-analyst",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "fta-origin-determination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "halal-certification-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "halal-certification-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "hs-classification-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "hs-classification-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "market-entry-strategist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "market-entry-strategy",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "output_type.market_entry_assessment",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "enables",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "procedure.co-export.compliance-determination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "logistics-coordination",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "logistics-coordinator",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "market-entry-strategist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "market-entry-strategy",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "output_type.lane_optimization_plan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "procedure.co-export.shipment-execution",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "customs-duty-drawback-specialist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "customs-duty-drawback-workflow",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "landed-cost-calculation",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "market-entry-strategist",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "output_type.drawback_positioning",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "composes_with",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "procedure.co-export.export-shipment-compliance",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "enables",
+      "from": "research-analysis",
+      "to": "documentation-writing",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/research-analysis/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "roo-qualification-worksheet",
+      "to": "fta-origin-determination",
+      "source": "prose"
+    },
+    {
+      "type": "requires",
+      "from": "roo-qualification-worksheet",
+      "to": "fta-origin-determination",
+      "source": "prerequisites",
+      "provenance": {
+        "file": "skills/roo-qualification-worksheet/SKILL.md",
+        "field": "prerequisites"
+      }
+    },
+    {
+      "type": "follows",
+      "from": "roo-qualification-worksheet",
+      "to": "halal-certification-workflow",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/roo-qualification-worksheet/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "roo-qualification-worksheet",
+      "to": "hs-classification-workflow",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "roo-qualification-worksheet",
+      "to": "trade-documentation-checklist",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "security-scan",
+      "to": "update-bun-packages",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill-lifecycle-manager",
+      "to": "script-lifecycle-manager",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/skill-lifecycle-manager/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "team-builder",
+      "to": "agent-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "team-builder",
+      "to": "skill-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "follows",
+      "from": "trade-documentation-checklist",
+      "to": "logistics-coordination",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/trade-documentation-checklist/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "trade-documentation-checklist",
+      "to": "trade-documentation-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/trade-documentation-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "translate",
+      "to": "documentation-writing",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/translate/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    }
+  ]
+}
