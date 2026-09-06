@@ -8,6 +8,7 @@
 
 | Skill | Layer | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |-------|-------|-------------------|--------|------------|--------|---------|
+| `accessibility-audit` | L3 | — | — | — | — | — |
 | `agent-lifecycle-manager` | L3 | — | — | skill-lifecycle-manager (composes_with) | — | — |
 | `api-documentation` | L3 | — | — | — | — | — |
 | `customs-duty-drawback-workflow` | L3 | customs-duty-drawback-specialist | — | landed-cost-calculation (follows) | — | — |
@@ -16,6 +17,7 @@
 | `evidence-ledger` | L3 | — | — | — | — | — |
 | `explain-me` | L3 | — | — | — | — | — |
 | `export-control-screening` | L3 | export-control-compliance-specialist | — | fta-origin-determination (composes_with), halal-certification-workflow (composes_with), hs-classification-workflow (composes_with), hs-classification-workflow (follows), market-entry-strategy (composes_with), roo-qualification-worksheet (composes_with) | — | — |
+| `finishing-a-development-branch` | L3 | — | — | — | — | — |
 | `foreign-regulation-monitoring` | L3 | foreign-regulatory-intelligence-analyst | — | export-control-screening (follows), fta-origin-determination (composes_with), halal-certification-workflow (composes_with), hs-classification-workflow (composes_with) | — | — |
 | `fta-origin-determination` | L3 | fta-origin-analyst | — | halal-certification-workflow (follows), logistics-coordination (composes_with), market-entry-strategy (composes_with), trade-documentation-checklist (follows) | — | — |
 | `gateguard` | L3 | — | — | — | — | — |
@@ -34,18 +36,24 @@
 | `landed-cost-calculation` | L3 | hs-classification-specialist, logistics-coordinator | — | hs-classification-workflow (composes_with), logistics-coordination (composes_with) | — | — |
 | `logistics-coordination` | L3 | logistics-coordinator | — | landed-cost-calculation (composes_with), market-entry-strategy (follows) | — | — |
 | `market-entry-strategy` | L3 | market-entry-strategist | — | foreign-regulation-monitoring (follows) | — | — |
+| `meeting` | L3 | — | — | — | — | — |
 | `meeting-facilitation` | L3 | — | — | — | — | — |
+| `platform-command-lifecycle-manager` | L3 | — | — | — | — | — |
+| `platform-skill-lifecycle-manager` | L3 | — | — | — | — | — |
 | `project-review` | L3 | — | — | — | — | — |
 | `research-analysis` | L3 | — | — | documentation-writing (enables) | — | — |
 | `roo-qualification-worksheet` | L3 | — | — | halal-certification-workflow (follows) | — | — |
 | `script-lifecycle-manager` | L3 | — | — | — | — | — |
 | `security-scan` | L3 | — | — | — | — | — |
 | `skill-lifecycle-manager` | L3 | — | — | script-lifecycle-manager (composes_with) | — | — |
+| `source-command-commit-push-pr` | L3 | — | — | — | — | — |
 | `standup-synthesizer` | L3 | — | — | — | — | — |
 | `sync` | L3 | — | — | — | — | — |
 | `team-builder` | L3 | — | — | — | — | — |
+| `token-usage-lint` | L3 | — | — | ui-ux-design-intelligence (follows) | — | — |
 | `trade-documentation-checklist` | L3 | trade-documentation-specialist | — | logistics-coordination (follows) | — | — |
 | `translate` | L3 | — | — | documentation-writing (composes_with) | — | — |
+| `ui-ux-design-intelligence` | L3 | — | — | documentation-writing (follows) | — | — |
 | `update-bun-packages` | L3 | — | — | — | — | — |
 | `validate-docs-links` | L3 | — | — | — | — | — |
 | `zod-contract-gate` | L3 | — | — | — | — | — |
