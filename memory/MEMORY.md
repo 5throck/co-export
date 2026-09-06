@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-09-06](2026-09-06.md) | chore: upgrade template to 0.6.0 |
 | [2026-09-03](2026-09-03.md) | chore: initial commit of co-export project scaffold |
 
 ## Meetings
