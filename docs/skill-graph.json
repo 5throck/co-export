@@ -17,6 +17,11 @@
       "layer": "L3"
     },
     {
+      "id": "ci-triage",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
       "id": "customs-duty-drawback-specialist",
       "type": "agent",
       "layer": "L3"
@@ -419,6 +424,12 @@
         "field": "relates_to",
         "index": 0
       }
+    },
+    {
+      "type": "references",
+      "from": "ci-triage",
+      "to": "project-review",
+      "source": "prose"
     },
     {
       "type": "used_by",
@@ -1598,6 +1609,12 @@
       "from": "procedure.co-export.shipment-execution",
       "to": "procedure.co-export.export-shipment-compliance",
       "source": "procedure_schema"
+    },
+    {
+      "type": "references",
+      "from": "project-review",
+      "to": "validate-docs-links",
+      "source": "prose"
     },
     {
       "type": "enables",
