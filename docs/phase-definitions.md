@@ -61,8 +61,7 @@ Some variants combine phases 1 and 2 when research and architecture planning are
 
 ### Phase 5 — Quality Assurance
 **PM owns**: runs audit scripts directly.
-- PM runs `audit-workspace` skill
-- PM runs `validate-docs-links` skill
+- PM runs `project-review` skill (use `baseline-only` mode for docs/link validation instead of invoking the deprecated `validate-docs-links` skill)
 - Maximum 2 fix iterations before escalating to user
 - **Output**: passing audit report
 
@@ -99,7 +98,7 @@ workflow: [`customs-duty-drawback-workflow`](../skills/customs-duty-drawback-wor
 runs once per export shipment as a Phase 3 sub-process, reusing the HS code and tariff rate
 already confirmed under the parent engagement's Phase 1-2 classification. It does not require a
 fresh Phase 2 approval gate per shipment — only if the underlying HS classification or refund
-method changes. See [`docs/co-export.context.md` § Dispatch / Handoff Chain](co-export.context.md#dispatch--handoff-chain)
+method changes. See [`docs/co-export.context.md` § Dispatch / Handoff Chain](co-export.context.md)
 for the full trigger condition.
 
 ---

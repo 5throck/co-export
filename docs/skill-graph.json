@@ -152,7 +152,17 @@
       "layer": "L3"
     },
     {
+      "id": "k-ecos",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
       "id": "k-kosis",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "k-krx",
       "type": "skill",
       "layer": "L3"
     },
@@ -188,11 +198,6 @@
     },
     {
       "id": "market-entry-strategy",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "meeting",
       "type": "skill",
       "layer": "L3"
     },
@@ -369,6 +374,161 @@
     {
       "id": "team-builder",
       "type": "skill",
+      "layer": "L3"
+    },
+    {
+      "id": "term:감사의견",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:감자",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:당기순이익",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:매출액",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:무상증자",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:미등록키",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:반기보고서",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:부적정",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:부채총계",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:분기보고서",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:분할",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:사업보고서",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:사용할수없는키",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:소송",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:영업이익",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:유가증권시장",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:유상증자",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:의견거절",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:자기주식처분",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:자기주식취득",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:자본총계",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:자산총계",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:적정",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:접근할수없는IP",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:정상",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:조회된데이터가없음",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:주요사항보고서",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:코넥스시장",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:코스닥시장",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:한정",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:합병",
+      "type": "term",
       "layer": "L3"
     },
     {
@@ -1075,6 +1235,370 @@
     },
     {
       "type": "references",
+      "from": "k-dart",
+      "to": "term:감사의견",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:감자",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:당기순이익",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:매출액",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:무상증자",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:미등록키",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:반기보고서",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:부적정",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:부채총계",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:분기보고서",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:분할",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:사업보고서",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:사용할수없는키",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:소송",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:영업이익",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:유가증권시장",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:유상증자",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:의견거절",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:자기주식처분",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:자기주식취득",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:자본총계",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:자산총계",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:적정",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:접근할수없는IP",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:정상",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:조회된데이터가없음",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:주요사항보고서",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:코넥스시장",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:코스닥시장",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:한정",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-dart",
+      "to": "term:합병",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-dart/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "k-ecos",
+      "to": "k-dart",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-ecos/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-ecos",
+      "to": "k-dart",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-ecos",
+      "to": "k-kosis",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-ecos/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-ecos",
+      "to": "k-kosis",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-ecos",
+      "to": "k-opendata",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-ecos/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-ecos",
+      "to": "k-opendata",
+      "source": "prose"
+    },
+    {
+      "type": "references",
       "from": "k-kosis",
       "to": "k-dart",
       "source": "prose"
@@ -1083,6 +1607,78 @@
       "type": "references",
       "from": "k-kosis",
       "to": "k-law",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-krx",
+      "to": "k-dart",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-krx/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-krx",
+      "to": "k-dart",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-krx",
+      "to": "k-ecos",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-krx/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-krx",
+      "to": "k-ecos",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-krx",
+      "to": "k-kosis",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-krx/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-krx",
+      "to": "k-kosis",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "k-krx",
+      "to": "k-opendata",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/k-krx/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "references",
+      "from": "k-krx",
+      "to": "k-opendata",
       "source": "prose"
     },
     {
@@ -1309,12 +1905,6 @@
       "from": "market-entry-strategy",
       "to": "output_type.market_expansion_plan",
       "source": "procedure_schema"
-    },
-    {
-      "type": "references",
-      "from": "meeting",
-      "to": "meeting-facilitation",
-      "source": "prose"
     },
     {
       "type": "references",

@@ -31,13 +31,14 @@
 | `i18n-layout` | L3 | i18n-specialist | — | — | — | — |
 | `i18n-locale-config` | L3 | i18n-specialist | — | — | — | — |
 | `k-dart` | L3 | — | — | — | — | — |
+| `k-ecos` | L3 | — | — | k-dart (composes_with), k-kosis (composes_with), k-opendata (composes_with) | — | — |
 | `k-kosis` | L3 | — | — | — | — | — |
+| `k-krx` | L3 | — | — | k-dart (composes_with), k-ecos (composes_with), k-kosis (composes_with), k-opendata (composes_with) | — | — |
 | `k-law` | L3 | — | — | — | — | — |
 | `k-opendata` | L3 | — | — | hs-classification-workflow (composes_with), k-kosis, landed-cost-calculation (composes_with), market-entry-strategy (composes_with) | — | — |
 | `landed-cost-calculation` | L3 | hs-classification-specialist, logistics-coordinator | — | hs-classification-workflow (composes_with), logistics-coordination (composes_with) | — | — |
 | `logistics-coordination` | L3 | logistics-coordinator | — | landed-cost-calculation (composes_with), market-entry-strategy (follows) | — | — |
 | `market-entry-strategy` | L3 | market-entry-strategist | — | foreign-regulation-monitoring (follows) | — | — |
-| `meeting` | L3 | — | — | — | — | — |
 | `meeting-facilitation` | L3 | — | — | — | — | — |
 | `platform-command-lifecycle-manager` | L3 | — | — | — | — | — |
 | `platform-skill-lifecycle-manager` | L3 | — | — | — | — | — |
@@ -73,7 +74,7 @@ Skills used in specific lifecycle phases (from `variant.json` `skill_manifest`):
 | `used_by` | Agent ↔ skill relation (from `required_skills` or `used_by_agents`) |
 | `phase` | Skill used in a lifecycle phase (from `variant.json` `skill_manifest.phases`) |
 | `supersedes` | Supersession — overrides (manual) or decision-record prose labels |
-| `references` | Backtick reference in SKILL.md/agent/ADR body prose, or DEC `knowledge_refs[]` naming an ADR |
+| `references` | Backtick reference in SKILL.md/agent/ADR body prose, DEC `knowledge_refs[]` naming an ADR, or skill → `term:` node from references/terms-ko.json (ADR-0072) |
 | `cites_skill` | Decision record `skills_used[]` validated against the skill set (ADR-0061 amendment 2026-08-25) |
 | `composes_with` | Typed `relates_to` entry — symmetric, used together in the same phase/workflow (ADR-0060 Amendment 3) |
 | `follows` | Typed `relates_to` entry — sequential/ordering relation, no dependency implication (ADR-0060 Amendment 3) |
@@ -88,3 +89,43 @@ Every edge additionally carries a JSON-only `provenance: {file, field, index?}`
 object recording exactly which frontmatter field/entry produced it (not rendered
 in this table). `inputs`/`outputs` are opaque per-skill labels, shown in the Skill
 Catalog table above — not skill references and not yet resolved as graph edges.
+
+## Korean Term Vocabulary (terms-ko.json)
+
+> Source-language vocabulary quoted from `references/terms-ko.json` data files
+> (CONSTITUTION §6.7 non-Markdown reference assets). Term ids are namespaced
+> `term:<용어>` in `docs/skill-graph.json`.
+
+| Term | Layer | Referencing skills |
+|------|-------|--------------------|
+| `감사의견` | L3 | `k-dart` |
+| `감자` | L3 | `k-dart` |
+| `당기순이익` | L3 | `k-dart` |
+| `매출액` | L3 | `k-dart` |
+| `무상증자` | L3 | `k-dart` |
+| `미등록키` | L3 | `k-dart` |
+| `반기보고서` | L3 | `k-dart` |
+| `부적정` | L3 | `k-dart` |
+| `부채총계` | L3 | `k-dart` |
+| `분기보고서` | L3 | `k-dart` |
+| `분할` | L3 | `k-dart` |
+| `사업보고서` | L3 | `k-dart` |
+| `사용할수없는키` | L3 | `k-dart` |
+| `소송` | L3 | `k-dart` |
+| `영업이익` | L3 | `k-dart` |
+| `유가증권시장` | L3 | `k-dart` |
+| `유상증자` | L3 | `k-dart` |
+| `의견거절` | L3 | `k-dart` |
+| `자기주식처분` | L3 | `k-dart` |
+| `자기주식취득` | L3 | `k-dart` |
+| `자본총계` | L3 | `k-dart` |
+| `자산총계` | L3 | `k-dart` |
+| `적정` | L3 | `k-dart` |
+| `접근할수없는IP` | L3 | `k-dart` |
+| `정상` | L3 | `k-dart` |
+| `조회된데이터가없음` | L3 | `k-dart` |
+| `주요사항보고서` | L3 | `k-dart` |
+| `코넥스시장` | L3 | `k-dart` |
+| `코스닥시장` | L3 | `k-dart` |
+| `한정` | L3 | `k-dart` |
+| `합병` | L3 | `k-dart` |
