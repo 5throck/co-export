@@ -59,7 +59,7 @@ This variant follows the standard 7-phase workflow defined in [`phase-definition
 ## Skills
 
 Nine domain skills, one per specialist, defined in `skills/<name>/SKILL.md` and mirrored to
-`.claude/skills/`, `.gemini/skills/`, `.agents/skills/`. See [AGENTS.md § Domain Skills](../AGENTS.md#domain-skills)
+`.claude/skills/`, `.gemini/skills/`, `.agents/skills/`. See [AGENTS.md § Domain Skills](../AGENTS.md)
 for the full table. Common skills inherited from `templates/common/skills/` cover research,
 documentation, and lifecycle management.
 
