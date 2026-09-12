@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-12T00:57:09.754Z
+**Generated**: 2026-09-12T04:17:32.534Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 12
-- **Skills**: 59
+- **Skills**: 60
 - **Scripts**: 82
 - **Commands**: 8
 
@@ -55,6 +55,7 @@
 | foreign-regulation-monitoring | 1.0.0 | active | skills/foreign-regulation-monitoring/SKILL.md | workspace | N/A | foreign-regulatory-intelligence-analyst |
 | fta-origin-determination | 1.0.0 | active | skills/fta-origin-determination/SKILL.md | workspace | N/A | fta-origin-analyst |
 | gateguard | 1.0.0 | active | skills/gateguard/SKILL.md | workspace | gateguard, /gateguard, investigate file, check before edit, pre-edit check | pm |
+| graft | 1.0.1 | active | .claude/skills/graft/SKILL.md | claude | graft, repo context graph, code map, who calls, where is this implemented | N/A |
 | halal-certification-workflow | 1.0.0 | active | skills/halal-certification-workflow/SKILL.md | workspace | N/A | halal-certification-specialist |
 | handbook | 0.4.0 | active | skills/handbook/SKILL.md | workspace | N/A | pm |
 | handbook-sync-audit | 1.0.0 | active | skills/handbook-sync-audit/SKILL.md | workspace | N/A | handbook-reviewer |
@@ -113,7 +114,7 @@
 | apply-handbook-theme.test.ts | 1.0.1 | scripts/tests/apply-handbook-theme.test.ts | bun:test |
 | apply-handbook-theme.ts | 1.0.0 | scripts/handbook/apply-handbook-theme.ts | N/A |
 | archive-memory.ts | 1.0.0 | scripts/archive-memory.ts | N/A |
-| audit.ts | 2.34.1 | scripts/audit.ts | bun |
+| audit.ts | 2.36.0 | scripts/audit.ts | bun |
 | build-search-index.ts | 1.0.0 | scripts/handbook/build-search-index.ts | N/A |
 | check-a11y.ts | 1.0.0 | scripts/handbook/check-a11y.ts | N/A |
 | check-authoring.ts | 1.2.0 | scripts/handbook/check-authoring.ts | N/A |
@@ -134,7 +135,7 @@
 | deploy-handbook.ts | 1.1.0 | scripts/handbook/deploy-handbook.ts | N/A |
 | deploy-readme-patch.test.ts | 1.0.0 | scripts/tests/deploy-readme-patch.test.ts | bun:test |
 | design-lint.ts | 1.0.0 | scripts/design-lint.ts | N/A |
-| dev-sync.ts | 1.12.0 | scripts/dev-sync.ts | bun |
+| dev-sync.ts | 1.13.0 | scripts/dev-sync.ts | bun |
 | dispatch-parallel.ts | 1.1.1 | scripts/dispatch-parallel.ts | N/A |
 | dispatch-serial.ts | 1.1.1 | scripts/dispatch-serial.ts | N/A |
 | dispatch.ts | 1.1.1 | scripts/dispatch.ts | N/A |
@@ -160,8 +161,8 @@
 | sync-agent-status.ts | 1.0.1 | scripts/sync-agent-status.ts | N/A |
 | sync-md.ts | 1.3.0 | scripts/sync-md.ts | N/A |
 | sync-skill-status.ts | 1.0.1 | scripts/sync-skill-status.ts | N/A |
-| sync-skills.ts | 1.6.0 | scripts/sync-skills.ts | N/A |
-| team-builder.ts | 1.3.0 | scripts/team-builder.ts | N/A |
+| sync-skills.ts | 1.7.0 | scripts/sync-skills.ts | N/A |
+| team-builder.ts | 1.4.0 | scripts/team-builder.ts | N/A |
 | test-runner.ts | 1.1.1 | scripts/test-runner.ts | fs, os, path |
 | translate-readme.ts | 1.0.0 | scripts/translate-readme.ts | bun, fs, path |
 | typecheck.ts | 1.1.1 | scripts/typecheck.ts | N/A |
@@ -177,7 +178,7 @@
 | validate-pm-extends.ts | 0.3.1 | scripts/validate-pm-extends.ts | N/A |
 | validate-procedures.ts | 1.1.0 | scripts/validate-procedures.ts | js-yaml |
 | validate-skills.ts | 1.5.1 | scripts/validate-skills.ts | N/A |
-| validate-templates.ts | 1.22.0 | scripts/validate-templates.ts | js-yaml |
+| validate-templates.ts | 1.24.0 | scripts/validate-templates.ts | js-yaml |
 | validate-variant-readiness.ts | 1.1.0 | scripts/validate-variant-readiness.ts | N/A |
 | verify-agent-deliverables.ts | 1.0.1 | scripts/verify-agent-deliverables.ts | fs |
 | verify-memory.ts | 1.2.0 | scripts/verify-memory.ts | fs, path |
@@ -209,7 +210,7 @@
 **Checked**: Claude (.claude/) vs Gemini (.gemini/)
 
 - **Commands with parity**: 8 / 8
-- **Skills with parity**: 8 / 59 (common-template skills are parity-exempt)
+- **Skills with parity**: 8 / 60 (common-template skills are parity-exempt)
 
 ---
 
