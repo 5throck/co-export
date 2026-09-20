@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "graph_profile": "deg/v1",
   "nodes": [
     {
       "id": "accessibility-audit",
@@ -362,6 +363,31 @@
       "layer": "L3"
     },
     {
+      "id": "stage.co-export.S1",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
+      "id": "stage.co-export.S2",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
+      "id": "stage.co-export.S3",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
+      "id": "stage.co-export.S4",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
+      "id": "stage.co-export.S5",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
       "id": "standup-synthesizer",
       "type": "skill",
       "layer": "L3"
@@ -579,6 +605,12 @@
         "field": "relates_to",
         "index": 0
       }
+    },
+    {
+      "type": "references",
+      "from": "agent-lifecycle-manager",
+      "to": "skill-lifecycle-manager",
+      "source": "prose"
     },
     {
       "type": "references",
@@ -1910,14 +1942,27 @@
     {
       "type": "references",
       "from": "pm",
+      "to": "agent-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "pm",
       "to": "decision-record",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "pm",
+      "to": "skill-lifecycle-manager",
       "source": "prose"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-export.compliance-determination",
       "to": "export-control-compliance-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -1929,13 +1974,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.compliance-determination",
       "to": "fta-origin-analyst",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-export.compliance-determination",
       "to": "halal-certification-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -1947,7 +1994,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.compliance-determination",
       "to": "hs-classification-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -1980,10 +2028,17 @@
       "source": "procedure_schema"
     },
     {
+      "type": "in_stage",
+      "from": "procedure.co-export.compliance-determination",
+      "to": "stage.co-export.S2",
+      "source": "process_schema"
+    },
+    {
       "type": "step_by_agent",
       "from": "procedure.co-export.export-shipment-compliance",
       "to": "fta-origin-analyst",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -1995,7 +2050,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.export-shipment-compliance",
       "to": "hs-classification-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2013,13 +2069,20 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.export-shipment-compliance",
       "to": "logistics-coordinator",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
       "from": "procedure.co-export.export-shipment-compliance",
       "to": "output_type.document_set",
       "source": "procedure_schema"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-export.export-shipment-compliance",
+      "to": "stage.co-export.S3",
+      "source": "process_schema"
     },
     {
       "type": "step_uses_skill",
@@ -2031,13 +2094,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.export-shipment-compliance",
       "to": "trade-documentation-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "export-control-compliance-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2055,13 +2120,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "foreign-regulatory-intelligence-analyst",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "fta-origin-analyst",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2073,7 +2140,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "halal-certification-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2085,7 +2153,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "hs-classification-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2097,7 +2166,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.market-entry-assessment",
       "to": "market-entry-strategist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2118,6 +2188,12 @@
       "source": "procedure_schema"
     },
     {
+      "type": "in_stage",
+      "from": "procedure.co-export.market-entry-assessment",
+      "to": "stage.co-export.S1",
+      "source": "process_schema"
+    },
+    {
       "type": "step_uses_skill",
       "from": "procedure.co-export.post-delivery-optimization",
       "to": "logistics-coordination",
@@ -2127,13 +2203,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.post-delivery-optimization",
       "to": "logistics-coordinator",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-export.post-delivery-optimization",
       "to": "market-entry-strategist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2154,10 +2232,17 @@
       "source": "procedure_schema"
     },
     {
+      "type": "in_stage",
+      "from": "procedure.co-export.post-delivery-optimization",
+      "to": "stage.co-export.S5",
+      "source": "process_schema"
+    },
+    {
       "type": "step_by_agent",
       "from": "procedure.co-export.shipment-execution",
       "to": "customs-duty-drawback-specialist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -2175,7 +2260,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-export.shipment-execution",
       "to": "market-entry-strategist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -2188,6 +2274,12 @@
       "from": "procedure.co-export.shipment-execution",
       "to": "procedure.co-export.export-shipment-compliance",
       "source": "procedure_schema"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-export.shipment-execution",
+      "to": "stage.co-export.S4",
+      "source": "process_schema"
     },
     {
       "type": "enables",
@@ -2243,6 +2335,12 @@
       "type": "references",
       "from": "security-scan",
       "to": "update-bun-packages",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill-lifecycle-manager",
+      "to": "agent-lifecycle-manager",
       "source": "prose"
     },
     {
