@@ -4,10 +4,11 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-09-21](2026-09-21.md) | fix(skills): complete handbook v0.6.0 delivery — Korean reference files |
 | [2026-09-20](2026-09-20.md) | chore: track graft ripgrep ignore file |
 | [2026-09-16](2026-09-16.md) | chore: sync template content — managed-block fix, mirror catch-up, validator refresh (2026-09-16 fleet resync) |
 | [2026-09-15](2026-09-15.md) | chore(upgrade): sync template infrastructure to v0.6.0 |
-| [2026-09-13](2026-09-13.md) | chore: sync template governance updates (ADR-0078 LLM work routing policy) |
+| 2026-09-13 | chore: sync template governance updates (ADR-0078 LLM work routing policy) |
 | [2026-09-12](2026-09-12.md) | chore: upgrade template to v0.6.0 (project-resync) |
 | [2026-09-06](2026-09-06.md) | chore: upgrade template to 0.6.0 |
 | [2026-09-03](2026-09-03.md) | chore: initial commit of co-export project scaffold |
