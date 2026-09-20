@@ -26,10 +26,10 @@
 | `handbook` | L3 | — | — | — | — | — |
 | `handbook-sync-audit` | L3 | — | — | — | — | — |
 | `hs-classification-workflow` | L3 | hs-classification-specialist | — | fta-origin-determination (follows), landed-cost-calculation (composes_with), logistics-coordination (composes_with), market-entry-strategy (composes_with), roo-qualification-worksheet (follows), trade-documentation-checklist (composes_with) | — | — |
-| `i18n-audit` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-formatting` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-layout` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-locale-config` | L3 | i18n-specialist | — | — | — | — |
+| `i18n-audit` | L3 | — | — | — | — | — |
+| `i18n-formatting` | L3 | — | — | — | — | — |
+| `i18n-layout` | L3 | — | — | — | — | — |
+| `i18n-locale-config` | L3 | — | — | — | — | — |
 | `k-dart` | L3 | — | — | — | — | — |
 | `k-ecos` | L3 | — | — | k-dart (composes_with), k-kosis (composes_with), k-opendata (composes_with) | — | — |
 | `k-kosis` | L3 | — | — | — | — | — |
