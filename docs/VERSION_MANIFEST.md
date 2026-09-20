@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-20T08:37:08.694Z
+**Generated**: 2026-09-20T13:21:35.984Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 12
-- **Skills**: 59
+- **Skills**: 57
 - **Scripts**: 90 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 8
 
@@ -42,7 +42,6 @@
 | accessibility-audit | 1.1.0 | active | skills/accessibility-audit/SKILL.md | workspace | accessibility-audit, /accessibility-audit, axe-core audit, wcag accessibility check, wcag 2.1 aa | pm |
 | agent-lifecycle-manager | 1.2.0 | active | skills/agent-lifecycle-manager/SKILL.md | workspace | create agent, new agent, validate agents, agent lifecycle, manage agents, hire agent, fire agent, deprecate agent | pm |
 | api-documentation | 1.0.0 | active | skills/api-documentation/SKILL.md | workspace | api documentation, document api, api reference, developer documentation, rest api docs, graphql docs, sdk documentation | pm |
-| audit-workspace | 1.0.0 | active | .claude/skills/audit-workspace/SKILL.md | both | audit workspace, run audit, check compliance, workspace check | auditor |
 | ci-triage | 0.1.0 | active | skills/ci-triage/SKILL.md | workspace | ci failure, triage failure, audit gate failed, scaffold failed, fix the pipeline | pm |
 | create-variant | 1.4.1 | active | .claude/skills/create-variant/SKILL.md | both | create variant, new variant, create variant, variant creation, scaffold new variant, new co- project | pm |
 | customs-duty-drawback-workflow | 1.0.0 | active | skills/customs-duty-drawback-workflow/SKILL.md | workspace | N/A | customs-duty-drawback-specialist |
@@ -58,7 +57,7 @@
 | gateguard | 1.0.0 | active | skills/gateguard/SKILL.md | workspace | gateguard, /gateguard, investigate file, check before edit, pre-edit check | pm |
 | graft | N/A | active | .claude/skills/graft/SKILL.md | claude | N/A | N/A |
 | halal-certification-workflow | 1.0.0 | active | skills/halal-certification-workflow/SKILL.md | workspace | N/A | halal-certification-specialist |
-| handbook | 0.4.0 | active | skills/handbook/SKILL.md | workspace | N/A | pm |
+| handbook | 0.6.0 | active | skills/handbook/SKILL.md | workspace | make handbook, create handbook, build course site, companion handbook, update handbook, handbook sync, handbook maintenance | pm |
 | handbook-sync-audit | 1.0.0 | active | skills/handbook-sync-audit/SKILL.md | workspace | N/A | handbook-reviewer |
 | hs-classification-workflow | 1.0.1 | active | skills/hs-classification-workflow/SKILL.md | workspace | N/A | hs-classification-specialist |
 | i18n-audit | 1.0.0 | active | skills/i18n-audit/SKILL.md | workspace | i18n audit, locale parity, translation parity, glossary audit, L10N parity | pm |
@@ -74,7 +73,6 @@
 | landed-cost-calculation | 1.0.0 | active | skills/landed-cost-calculation/SKILL.md | workspace | landed cost calculation, landed cost breakdown, duty freight insurance breakdown, export pricing cost model, per-unit landed cost, incoterms cost comparison | logistics-coordinator |
 | logistics-coordination | 1.1.0 | active | skills/logistics-coordination/SKILL.md | workspace | N/A | logistics-coordinator |
 | market-entry-strategy | 1.0.0 | active | skills/market-entry-strategy/SKILL.md | workspace | N/A | market-entry-strategist |
-| meeting | 1.4.0 | active | .claude/skills/meeting/SKILL.md | both | meeting, agent discussion, collaborative decision, multi-agent coordination, facilitate meeting | pm |
 | meeting-facilitation | 1.4.1 | active | skills/meeting-facilitation/SKILL.md | workspace | meeting, agent discussion, collaborative decision, multi-agent coordination, facilitate meeting | pm |
 | platform-command-lifecycle-manager | 1.0.0 | active | skills/platform-command-lifecycle-manager/SKILL.md | workspace | create platform command, new .claude command, new .gemini command, platform command lifecycle, command parity, propagate command | pm |
 | platform-skill-lifecycle-manager | 1.0.0 | active | skills/platform-skill-lifecycle-manager/SKILL.md | workspace | create platform skill, new .claude skill, new .gemini skill, platform skill version, platform skill lifecycle, update platform skill | pm |
@@ -220,7 +218,7 @@
 **Checked**: Claude (.claude/) vs Gemini (.gemini/)
 
 - **Commands with parity**: 8 / 8
-- **Skills with parity**: 8 / 59 (common-template skills are parity-exempt)
+- **Skills with parity**: 6 / 57 (common-template skills are parity-exempt)
 
 ---
 
@@ -235,7 +233,6 @@
 - [WARNING] Skill foreign-regulation-monitoring has no triggers defined
 - [WARNING] Skill fta-origin-determination has no triggers defined
 - [WARNING] Skill halal-certification-workflow has no triggers defined
-- [WARNING] Skill handbook has no triggers defined
 - [WARNING] Skill handbook-sync-audit has no triggers defined
 - [WARNING] Skill hs-classification-workflow has no triggers defined
 - [WARNING] Skill logistics-coordination has no triggers defined
