@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-20T07:33:12.066Z
+**Generated**: 2026-09-20T08:25:22.160Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 12
-- **Skills**: 60
+- **Skills**: 59
 - **Scripts**: 90 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 8
 
@@ -28,7 +28,7 @@
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-12 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | inherit | 2026-09-02 |
 | market-entry-strategist | agents/market-entry-strategist.md | medium | inherit | 2026-09-02 |
-| pm | agents/pm.md | N/A | N/A | 2026-09-16 |
+| pm | agents/pm.md | N/A | N/A | 2026-09-20 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-09-02 |
 | trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | inherit | 2026-09-02 |
 
@@ -96,7 +96,6 @@
 | ui-ux-design-intelligence | 1.0.1 | active | skills/ui-ux-design-intelligence/SKILL.md | workspace | design system, ui design, ux design, component design, visual design, design tokens, interface design | pm |
 | update-bun-packages | 1.3.1 | active | skills/update-bun-packages/SKILL.md | workspace | update bun packages, upgrade bun packages, bun update, update dependencies, upgrade dependencies | pm |
 | upgrade-project | 1.0.0 | active | .claude/skills/upgrade-project/SKILL.md | both | upgrade project, upgrade template, sync project with template, refresh project, update project infrastructure | pm |
-| validate-docs-links | 1.0.0 | active | .claude/skills/validate-docs-links/SKILL.md | both | validate links, check links, broken links, docs validation | pm |
 | variant-feature | 1.0.0 | active | .claude/skills/variant-feature/SKILL.md | both | add feature to variant, extend variant, variant feature, add agent to variant, add skill to variant | scaffolding-expert |
 | zod-contract-gate | 1.0.0 | active | skills/zod-contract-gate/SKILL.md | workspace | zod-contract-gate, /zod-contract-gate, zod contract validation, schema contract gate, runtime schema validation | architect |
 
@@ -221,7 +220,7 @@
 **Checked**: Claude (.claude/) vs Gemini (.gemini/)
 
 - **Commands with parity**: 8 / 8
-- **Skills with parity**: 9 / 60 (common-template skills are parity-exempt)
+- **Skills with parity**: 8 / 59 (common-template skills are parity-exempt)
 
 ---
 
