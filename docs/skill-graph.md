@@ -14,6 +14,7 @@
 | `ci-triage` | L3 | — | — | — | — | — |
 | `customs-duty-drawback-workflow` | L3 | customs-duty-drawback-specialist | — | landed-cost-calculation (follows) | — | — |
 | `decision-record` | L3 | — | — | — | — | — |
+| `design-foundation` | L3 | — | — | accessibility-audit (composes_with), token-usage-lint (composes_with), ui-ux-design-intelligence (enables) | — | — |
 | `documentation-writing` | L3 | — | — | team-builder (composes_with) | — | — |
 | `evidence-ledger` | L3 | — | — | — | — | — |
 | `explain-me` | L3 | — | — | — | — | — |
