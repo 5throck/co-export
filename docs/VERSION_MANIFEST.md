@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-25T10:21:15.170Z
+**Generated**: 2026-09-25T17:16:48.238Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -28,7 +28,7 @@
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-20 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | inherit | 2026-09-02 |
 | market-entry-strategist | agents/market-entry-strategist.md | medium | inherit | 2026-09-02 |
-| pm | agents/pm.md | N/A | N/A | 2026-09-23 |
+| pm | agents/pm.md | N/A | N/A | 2026-09-25 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-09-02 |
 | trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | inherit | 2026-09-02 |
 
