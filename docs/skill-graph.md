@@ -95,6 +95,7 @@ Catalog table above — not skill references and not yet resolved as graph edges
 | Document | Type | Cites skills | References | Supersedes |
 |----------|------|--------------|------------|------------|
 | `doc:AGENTS.md` | doc | `agent-lifecycle-manager`, `meeting-facilitation`, `project-review`, `security-scan`, `skill-lifecycle-manager`, `source-command-commit-push-pr`, `sync` | — | — |
+| `doc:CODEX.md` | doc | `meeting-facilitation` | — | — |
 
 ## Korean Term Vocabulary (terms-ko.json)
 
