@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-29T04:07:44.423Z
+**Generated**: 2026-09-30T01:07:20.821Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -25,7 +25,7 @@
 | fta-origin-analyst | agents/fta-origin-analyst.md | high | inherit | 2026-09-02 |
 | halal-certification-specialist | agents/halal-certification-specialist.md | medium | inherit | 2026-09-02 |
 | hs-classification-specialist | agents/hs-classification-specialist.md | high | inherit | 2026-09-02 |
-| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-20 |
+| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-29 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | inherit | 2026-09-02 |
 | market-entry-strategist | agents/market-entry-strategist.md | medium | inherit | 2026-09-02 |
 | pm | agents/pm.md | N/A | N/A | 2026-09-25 |
