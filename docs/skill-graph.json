@@ -108,6 +108,11 @@
       "layer": "L3"
     },
     {
+      "id": "graft",
+      "type": "skill",
+      "layer": "L3"
+    },
+    {
       "id": "halal-certification-specialist",
       "type": "agent",
       "layer": "L3"

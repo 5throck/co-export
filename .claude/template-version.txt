@@ -1,5 +1,0 @@
-variant=co-export
-version=0.8.1
-platform=all
-country=KR
-upgraded=2026-09-29T04:07:41.518Z
