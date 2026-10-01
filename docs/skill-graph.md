@@ -23,6 +23,7 @@
 | `foreign-regulation-monitoring` | L3 | foreign-regulatory-intelligence-analyst | — | export-control-screening (follows), fta-origin-determination (composes_with), halal-certification-workflow (composes_with), hs-classification-workflow (composes_with) | — | — |
 | `fta-origin-determination` | L3 | fta-origin-analyst | — | halal-certification-workflow (follows), logistics-coordination (composes_with), market-entry-strategy (composes_with), trade-documentation-checklist (follows) | — | — |
 | `gateguard` | L3 | — | — | — | — | — |
+| `graft` | L3 | — | — | — | — | — |
 | `halal-certification-workflow` | L3 | halal-certification-specialist | — | export-control-screening (follows), hs-classification-workflow (composes_with), market-entry-strategy (composes_with) | — | — |
 | `handbook` | L3 | — | — | — | — | — |
 | `handbook-sync-audit` | L3 | — | — | — | — | — |
