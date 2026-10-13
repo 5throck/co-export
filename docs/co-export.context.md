@@ -92,7 +92,7 @@ Client engagement / task received
   6. git push + gh pr create
 ```
 
-### Dispatch / Handoff Chain
+### Agent Dispatch Order (Dispatch / Handoff Chain)
 
 ```
 PM (Phase 0: triage + scope)
