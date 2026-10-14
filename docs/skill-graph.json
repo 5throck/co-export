@@ -113,7 +113,7 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "57d8837a135c6759",
+      "content_hash": "b018b0db9dda335b",
       "version": "1.0.0",
       "mirrors": [
         "agents/market-entry-strategist.md"
