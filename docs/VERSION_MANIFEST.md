@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-10-26T17:31:16.554Z
+**Generated**: 2026-10-26T21:06:55.457Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,18 +19,18 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | inherit | 2026-09-02 |
-| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | inherit | 2026-09-02 |
-| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | inherit | 2026-09-02 |
-| fta-origin-analyst | agents/fta-origin-analyst.md | high | inherit | 2026-09-02 |
-| halal-certification-specialist | agents/halal-certification-specialist.md | medium | inherit | 2026-09-02 |
-| hs-classification-specialist | agents/hs-classification-specialist.md | high | inherit | 2026-09-02 |
-| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-29 |
-| logistics-coordinator | agents/logistics-coordinator.md | low | inherit | 2026-09-02 |
-| market-entry-strategist | agents/market-entry-strategist.md | medium | inherit | 2026-10-13 |
+| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | inherit | 2026-10-26 |
+| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | inherit | 2026-10-26 |
+| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | inherit | 2026-10-26 |
+| fta-origin-analyst | agents/fta-origin-analyst.md | high | inherit | 2026-10-26 |
+| halal-certification-specialist | agents/halal-certification-specialist.md | medium | inherit | 2026-10-26 |
+| hs-classification-specialist | agents/hs-classification-specialist.md | high | inherit | 2026-10-26 |
+| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-10-26 |
+| logistics-coordinator | agents/logistics-coordinator.md | low | inherit | 2026-10-26 |
+| market-entry-strategist | agents/market-entry-strategist.md | medium | inherit | 2026-10-26 |
 | pm | agents/pm.md | N/A | N/A | 2026-10-04 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-09-02 |
-| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | inherit | 2026-09-02 |
+| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | inherit | 2026-10-26 |
 
 ---
 
