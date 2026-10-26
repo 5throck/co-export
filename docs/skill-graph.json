@@ -9,8 +9,8 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "66903801f5099a0d",
-      "version": "1.0.0",
+      "content_hash": "22312a4d7ff42c9d",
+      "version": "1.1.0",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
       ]
@@ -22,8 +22,8 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "64fb6aa6cc661c43",
-      "version": "1.0.0",
+      "content_hash": "5def5147c2200a21",
+      "version": "1.1.0",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
       ]
@@ -35,8 +35,8 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "25dfc3c99db211aa",
-      "version": "1.0.0",
+      "content_hash": "7f20f33ec036eb98",
+      "version": "1.1.0",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
       ]
@@ -48,8 +48,8 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "a05e3a555e74ba03",
-      "version": "1.0.0",
+      "content_hash": "ff06da05090900b5",
+      "version": "1.1.0",
       "mirrors": [
         "agents/fta-origin-analyst.md"
       ]
@@ -61,8 +61,8 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "a2c893a9089d0c6f",
-      "version": "1.0.0",
+      "content_hash": "1585ad5b85f1886c",
+      "version": "1.1.0",
       "mirrors": [
         "agents/halal-certification-specialist.md"
       ]
@@ -74,8 +74,8 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "6b041f820d7f59f6",
-      "version": "1.1.0",
+      "content_hash": "c71b8b2080f73e31",
+      "version": "1.2.0",
       "mirrors": [
         "agents/hs-classification-specialist.md"
       ]
@@ -87,7 +87,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "f9559e9bbb387f61",
+      "content_hash": "6337c4aefb2118ef",
       "version": "1.0.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -100,8 +100,8 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "9e1902daf2b45cdc",
-      "version": "1.1.0",
+      "content_hash": "8be23be807b963c4",
+      "version": "1.2.0",
       "mirrors": [
         "agents/logistics-coordinator.md"
       ]
@@ -113,8 +113,8 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "b018b0db9dda335b",
-      "version": "1.0.0",
+      "content_hash": "49102f3b86123fba",
+      "version": "1.1.0",
       "mirrors": [
         "agents/market-entry-strategist.md"
       ]
@@ -139,8 +139,8 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "18defab1ede14ce0",
-      "version": "1.1.0",
+      "content_hash": "6dc76d84c8df607e",
+      "version": "1.2.0",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
       ]
@@ -290,8 +290,8 @@
       "name": "agent-lifecycle-manager",
       "scope": "root",
       "capability": "agent-lifecycle-manager",
-      "content_hash": "5f3763d3efa41c1b",
-      "version": "1.3.0",
+      "content_hash": "230ce8c036a46601",
+      "version": "1.3.1",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
         ".claude/skills/agent-lifecycle-manager/SKILL.md",
@@ -1100,8 +1100,8 @@
       "name": "team-builder",
       "scope": "root",
       "capability": "team-builder",
-      "content_hash": "b2d442108c2f0c78",
-      "version": "1.1.0",
+      "content_hash": "c375e7fd2ba21e93",
+      "version": "1.2.0",
       "mirrors": [
         "skills/team-builder/SKILL.md",
         ".claude/skills/team-builder/SKILL.md",
@@ -2985,6 +2985,17 @@
       }
     },
     {
+      "type": "used_by",
+      "from": "skill:root/i18n-audit",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 3
+      }
+    },
+    {
       "type": "references",
       "from": "skill:root/i18n-audit",
       "to": "skill:root/i18n-formatting",
@@ -3001,6 +3012,17 @@
       "from": "skill:root/i18n-audit",
       "to": "skill:root/i18n-locale-config",
       "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/i18n-formatting",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 1
+      }
     },
     {
       "type": "references",
@@ -3021,6 +3043,17 @@
       "source": "prose"
     },
     {
+      "type": "used_by",
+      "from": "skill:root/i18n-layout",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 2
+      }
+    },
+    {
       "type": "references",
       "from": "skill:root/i18n-layout",
       "to": "skill:root/i18n-formatting",
@@ -3037,6 +3070,17 @@
       "from": "skill:root/i18n-layout",
       "to": "skill:root/translate",
       "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/i18n-locale-config",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
     },
     {
       "type": "references",
