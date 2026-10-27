@@ -3,11 +3,18 @@
 Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — this body describes exactly the merged content.
 
 - Variant: co-export
-- Template: 0.20.1 → 0.21.0
-- Delivered: 1 file(s) at 2026-10-26T21:06:53.351Z
+- Template: 0.21.0 → 0.22.0
+- Delivered: 21 file(s) at 2026-10-27T18:53:02.040Z
 
 ### Delivery footprint
 
-- (root) — 1 file(s)
+- scripts/ — 16 file(s)
+- (root) — 2 file(s)
+- docs/ — 2 file(s)
+- agents/ — 1 file(s)
 
-_Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution)._
+### Decisions
+
+- INFO: 75 / WARN: 2 / ERROR: 0
+
+_Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution; ERROR dispositions block auto-E5 until resolved)._
