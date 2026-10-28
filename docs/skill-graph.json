@@ -9,8 +9,8 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "22312a4d7ff42c9d",
-      "version": "1.1.0",
+      "content_hash": "86e5fba88228062f",
+      "version": "1.1.1",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
       ]
@@ -22,8 +22,8 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "5def5147c2200a21",
-      "version": "1.1.0",
+      "content_hash": "f289d333d39f15c5",
+      "version": "1.1.1",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
       ]
@@ -35,8 +35,8 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "7f20f33ec036eb98",
-      "version": "1.1.0",
+      "content_hash": "89bb80acd0cd14dd",
+      "version": "1.1.1",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
       ]
@@ -48,8 +48,8 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "ff06da05090900b5",
-      "version": "1.1.0",
+      "content_hash": "4b4e034d038ddc4a",
+      "version": "1.1.1",
       "mirrors": [
         "agents/fta-origin-analyst.md"
       ]
@@ -61,8 +61,8 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "1585ad5b85f1886c",
-      "version": "1.1.0",
+      "content_hash": "3ca4cbb33583f35e",
+      "version": "1.1.1",
       "mirrors": [
         "agents/halal-certification-specialist.md"
       ]
@@ -74,8 +74,8 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "c71b8b2080f73e31",
-      "version": "1.2.0",
+      "content_hash": "d68cf7755bfa889a",
+      "version": "1.2.1",
       "mirrors": [
         "agents/hs-classification-specialist.md"
       ]
@@ -87,8 +87,8 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "beee33cb58ee3d59",
-      "version": "1.1.0",
+      "content_hash": "d1406d2480f28fc7",
+      "version": "1.1.1",
       "mirrors": [
         "agents/i18n-specialist.md"
       ]
@@ -100,8 +100,8 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "8be23be807b963c4",
-      "version": "1.2.0",
+      "content_hash": "adc47b17345c702e",
+      "version": "1.2.1",
       "mirrors": [
         "agents/logistics-coordinator.md"
       ]
@@ -113,8 +113,8 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "49102f3b86123fba",
-      "version": "1.1.0",
+      "content_hash": "27e32c6f3743a28c",
+      "version": "1.1.1",
       "mirrors": [
         "agents/market-entry-strategist.md"
       ]
@@ -126,7 +126,7 @@
       "name": "pm",
       "scope": "root",
       "capability": "pm",
-      "content_hash": "9cf9fdffde652971",
+      "content_hash": "8b0ab1491881872a",
       "version": "1.1.0",
       "mirrors": [
         "agents/pm.md"
@@ -139,8 +139,8 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "6dc76d84c8df607e",
-      "version": "1.2.0",
+      "content_hash": "4b5f8d302152cb35",
+      "version": "1.2.1",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
       ]
