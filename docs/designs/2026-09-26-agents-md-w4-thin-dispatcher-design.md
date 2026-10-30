@@ -1,7 +1,7 @@
 # W4 Thin-Dispatcher Conversion — co-export
 
 - **Date**: 2026-09-26
-- **Status**: Approved (one-design-doc convention, ADR-0074; ADR-0090 fleet rollout)
+- **Status**: Implemented (retro-marked from Approved — registry already implemented; header flipped per the spec-header-consistency gate)
 
 ## Background & Change
 
