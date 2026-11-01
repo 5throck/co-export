@@ -6,6 +6,12 @@
         "mcp",
         "@nanonets/graft"
       ]
+    },
+    "trail": {
+      "command": "trail",
+      "args": [
+        "mcp"
+      ]
     }
   }
 }
