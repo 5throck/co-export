@@ -16,6 +16,7 @@
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
 | `root/customs-duty-drawback-workflow` | L3 | 1.0.0 | root/customs-duty-drawback-specialist | — | root/landed-cost-calculation (follows) | — | — |
 | `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.0 | — | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
 | `root/evidence-ledger` | L3 | 1.1.0 | — | — | — | — | — |
@@ -272,7 +273,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-39 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+40 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -284,7 +285,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-02), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-03), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
-- **unused** (0 sessions in 90 days) (53): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/ci-triage, root/customs-duty-drawback-workflow, root/decision-record, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/export-control-screening, root/finishing-a-development-branch, root/foreign-regulation-monitoring, root/fta-origin-determination, root/gateguard, root/graft, root/halal-certification-workflow, root/handbook, root/handbook-sync-audit, root/hs-classification-workflow, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/landed-cost-calculation, root/logistics-coordination, root/market-entry-strategy, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/roo-qualification-worksheet, root/script-lifecycle-manager … and 13 more
+- **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/ci-triage, root/customs-duty-drawback-workflow, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/export-control-screening, root/finishing-a-development-branch, root/foreign-regulation-monitoring, root/fta-origin-determination, root/gateguard, root/graft, root/halal-certification-workflow, root/handbook, root/handbook-sync-audit, root/hs-classification-workflow, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/landed-cost-calculation, root/logistics-coordination, root/market-entry-strategy, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/roo-qualification-worksheet … and 14 more

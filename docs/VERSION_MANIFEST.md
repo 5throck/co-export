@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-01T18:19:13.554Z
+**Generated**: 2026-11-02T22:50:51.451Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 12
-- **Skills**: 53
+- **Skills**: 54
 - **Scripts**: 98 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 8
 
@@ -45,6 +45,7 @@
 | ci-triage | 0.2.0 | active | skills/ci-triage/SKILL.md | workspace | ci failure, triage failure, audit gate failed, scaffold failed, fix the pipeline | pm |
 | customs-duty-drawback-workflow | 1.0.0 | active | skills/customs-duty-drawback-workflow/SKILL.md | workspace | N/A | customs-duty-drawback-specialist |
 | decision-record | 1.1.0 | active | skills/decision-record/SKILL.md | workspace | decision record, gate ruling, go/no-go decision, escalation decision, record a decision | pm |
+| delegate-to-hub | 1.0.1 | active | skills/delegate-to-hub/SKILL.md | workspace | delegate to hub, delegation ticket, hub delegation, escalate to hub, file delegation | pm |
 | design-foundation | 1.1.0 | active | skills/design-foundation/SKILL.md | workspace | design foundation, design principles, design guide, design tokens setup, design decision record | architect |
 | documentation-writing | 1.0.3 | active | skills/documentation-writing/SKILL.md | workspace | write documentation, create guide, draft communication, write manual, create tutorial, documentation, technical writing | pm |
 | evidence-ledger | 1.1.0 | active | skills/evidence-ledger/SKILL.md | workspace | evidence ledger, citation ledger, claim verification, source verification, evidence tracking | pm |
@@ -223,8 +224,8 @@
 
 - **Commands with parity (gemini mirror)**: 8 / 8
 - **Commands with codex prompts mapping**: 8 / 8
-- **Skills in all four mirrors**: 0 / 53
-- **Skills in claude+gemini only (both)**: 0 / 53 (common-template skills are parity-exempt)
+- **Skills in all four mirrors**: 0 / 54
+- **Skills in claude+gemini only (both)**: 0 / 54 (common-template skills are parity-exempt)
 
 ---
 
