@@ -33,7 +33,7 @@
 | `root/hs-classification-workflow` | L3 | 1.0.1 | root/hs-classification-specialist | — | root/fta-origin-determination (follows), root/landed-cost-calculation (composes_with), root/logistics-coordination (composes_with), root/market-entry-strategy (composes_with), root/roo-qualification-worksheet (follows), root/trade-documentation-checklist (composes_with) | — | — |
 | `root/i18n-audit` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
-| `root/i18n-layout` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-layout` | L3 | 1.1.0 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/k-dart` | L3 | 2.1.2 | — | — | root/k-ecos (composes_with), root/k-kosis (composes_with), root/k-law | — | — |
 | `root/k-ecos` | L3 | 1.0.0 | — | — | root/k-dart (composes_with), root/k-kosis (composes_with), root/k-opendata (composes_with) | — | — |
