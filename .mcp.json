@@ -1,12 +1,5 @@
 {
   "mcpServers": {
-    "graft": {
-      "command": "graft",
-      "args": [
-        "mcp",
-        "@nanonets/graft"
-      ]
-    },
     "trail": {
       "command": "trail",
       "args": [
