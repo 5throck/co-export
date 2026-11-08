@@ -47,7 +47,7 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `hs-classification-workflow` | 1.0.1 | active | hs-classification-specialist | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-layout` | 1.0.1 | active | pm | 2026-11-06 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-layout` | 1.1.0 | active | pm | 2026-11-06 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-locale-config` | 1.0.0 | active | pm | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `k-dart` | 2.1.2 | active | strategy-analyst | 2026-08-09 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `k-ecos` | 1.0.0 | active | financial-analyst | 2026-09-11 | — | Added by fleet resync reconcile backfill (2026-09-22) |
@@ -79,5 +79,4 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `zod-contract-gate` | 1.0.2 | active | architect | 2026-08-06 | — | Defines Zod runtime schema validation patterns and contract safety rules |
 | `design-foundation` | 1.1.0 | active | architect | 2026-09-26 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
-| `graft` | 1.0.0 | active | pm | 2026-10-01 | — | — |
 | `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |
