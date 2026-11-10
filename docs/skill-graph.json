@@ -9,7 +9,7 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "86e5fba88228062f",
+      "content_hash": "6eaccc6bf51a0094",
       "version": "1.1.1",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
@@ -22,7 +22,7 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "f289d333d39f15c5",
+      "content_hash": "3bc21fea6615eb64",
       "version": "1.1.1",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
@@ -35,7 +35,7 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "89bb80acd0cd14dd",
+      "content_hash": "0def719b03a44a55",
       "version": "1.1.1",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
@@ -48,7 +48,7 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "24551b10ae35dfd3",
+      "content_hash": "e016c20d5aefef63",
       "version": "1.1.2",
       "mirrors": [
         "agents/fta-origin-analyst.md"
@@ -61,7 +61,7 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "3ca4cbb33583f35e",
+      "content_hash": "6b3c4f7e5df23f2b",
       "version": "1.1.1",
       "mirrors": [
         "agents/halal-certification-specialist.md"
@@ -74,7 +74,7 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "d68cf7755bfa889a",
+      "content_hash": "7fe9fcd7e1c0ad13",
       "version": "1.2.1",
       "mirrors": [
         "agents/hs-classification-specialist.md"
@@ -87,7 +87,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "bcd1b046707ffb6d",
+      "content_hash": "3965e06d6ed7e780",
       "version": "1.1.1",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -100,7 +100,7 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "adc47b17345c702e",
+      "content_hash": "203f43e42f2c41ff",
       "version": "1.2.1",
       "mirrors": [
         "agents/logistics-coordinator.md"
@@ -113,7 +113,7 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "27e32c6f3743a28c",
+      "content_hash": "dad442070a604e6e",
       "version": "1.1.1",
       "mirrors": [
         "agents/market-entry-strategist.md"
@@ -139,7 +139,7 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "4b5f8d302152cb35",
+      "content_hash": "1ffdc569a6cdec37",
       "version": "1.2.1",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
@@ -2011,6 +2011,42 @@
   "edges": [
     {
       "type": "references",
+      "from": "agent:root/customs-duty-drawback-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/export-control-compliance-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/foreign-regulatory-intelligence-analyst",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/fta-origin-analyst",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/halal-certification-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/hs-classification-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
       "from": "agent:root/i18n-specialist",
       "to": "skill:root/i18n-audit",
       "source": "prose"
@@ -2054,7 +2090,25 @@
     {
       "type": "references",
       "from": "agent:root/i18n-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/i18n-specialist",
       "to": "skill:root/translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/logistics-coordinator",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/market-entry-strategist",
+      "to": "skill:root/meeting-facilitation",
       "source": "prose"
     },
     {
@@ -2073,6 +2127,12 @@
       "type": "references",
       "from": "agent:root/pm",
       "to": "skill:root/skill-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/trade-documentation-specialist",
+      "to": "skill:root/meeting-facilitation",
       "source": "prose"
     },
     {
