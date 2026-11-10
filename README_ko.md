@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-translated_from_hash: 44f12b799380fbf5048beaf671146e9c0fe848efe747621cb1c3803858189b0f
+translated_from_hash: 01ab4abba50e9ef73f51f9d6dd1add261b719cab1a4daaecd28441d685032cd9
 lang: ko
 lang_reason: source-material
 ---
@@ -84,7 +84,7 @@ lang_reason: source-material
 - `/sync "feat: ..."` — 전체 파이프라인: memlog → changelog → audit → commit → PR.
 - `/changelog "..."` — `CHANGELOG.md`에 항목 추가.
 - `/memlog "summary"` — 오늘 세션 로그에 요약 추가.
-- `/meeting` — 구조화된 인라인 다중 에이전트 토론 진행.
+- `/meeting` — 2026-09-26부로 폐지되었습니다; 구조화된 인라인 다중 에이전트 토론은 `meeting-facilitation` 스킬을 명시적으로 호출하세요.
 
 ## 변형 유형
 
