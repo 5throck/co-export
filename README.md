@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: 44f12b799380fbf5048beaf671146e9c0fe848efe747621cb1c3803858189b0f
+content_hash: 01ab4abba50e9ef73f51f9d6dd1add261b719cab1a4daaecd28441d685032cd9
 ---
 
 # co-export
@@ -82,7 +82,7 @@ Our daily operations are driven by slash commands (registered as Skills by Claud
 - `/sync "feat: ..."` — Full pipeline: memlog → changelog → audit → commit → PR.
 - `/changelog "..."` — Add an entry to `CHANGELOG.md`.
 - `/memlog "summary"` — Append a summary to today's session log.
-- `/meeting` — Run a structured, inline multi-agent discussion.
+- `/meeting` — retired 2026-09-26; invoke the `meeting-facilitation` skill explicitly for a structured, inline multi-agent discussion.
 
 ## Variant Type
 
@@ -100,4 +100,4 @@ See `scripts/helpers/variant-governance-rules.ts` for promotion criteria.
 
 ---
 
-*Last Updated: 2026-09-02*
+*Last Updated: 2026-11-10*
