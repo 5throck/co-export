@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-10T02:13:22.365Z
+**Generated**: 2026-11-17T17:10:14.177Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,18 +19,18 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | claude-opus-5-5 | 2026-10-28 |
-| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | claude-opus-5-5 | 2026-10-28 |
-| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| fta-origin-analyst | agents/fta-origin-analyst.md | high | claude-opus-5-5 | 2026-11-07 |
-| halal-certification-specialist | agents/halal-certification-specialist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| hs-classification-specialist | agents/hs-classification-specialist.md | high | claude-opus-5-5 | 2026-10-28 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-07 |
-| logistics-coordinator | agents/logistics-coordinator.md | low | claude-haiku-5-5 | 2026-10-28 |
-| market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
+| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
+| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| fta-origin-analyst | agents/fta-origin-analyst.md | high | claude-opus-5-5 | 2026-11-10 |
+| halal-certification-specialist | agents/halal-certification-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| hs-classification-specialist | agents/hs-classification-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| logistics-coordinator | agents/logistics-coordinator.md | low | claude-haiku-5-5 | 2026-11-10 |
+| market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 | README_ko | agents/README_ko.md | N/A | — | 2026-09-02 |
-| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 
 ---
 
