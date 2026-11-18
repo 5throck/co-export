@@ -35,9 +35,9 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `documentation-writing` | 1.0.3 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic guide/manual/tutorial writing, not domain-specific |
 | `evidence-ledger` | 1.1.0 | active | pm | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `explain-me` | 1.0.0 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
+| `explain-me` | 1.0.1 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
 | `export-control-screening` | 1.0.0 | active | export-control-compliance-specialist | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `finishing-a-development-branch` | 1.0.1 | active | pm | 2026-06-13 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
+| `finishing-a-development-branch` | 1.0.2 | active | pm | 2026-11-08 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `foreign-regulation-monitoring` | 1.0.0 | active | foreign-regulatory-intelligence-analyst | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `fta-origin-determination` | 1.0.0 | active | fta-origin-analyst | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
@@ -45,22 +45,22 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `handbook` | 0.6.0 | active | pm | 2026-09-20 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `hs-classification-workflow` | 1.0.1 | active | hs-classification-specialist | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-layout` | 1.1.0 | active | pm | 2026-11-06 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-locale-config` | 1.0.0 | active | pm | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-dart` | 2.1.2 | active | strategy-analyst | 2026-08-09 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-ecos` | 1.0.0 | active | financial-analyst | 2026-09-11 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-kosis` | 1.0.2 | active | financial-analyst | 2026-08-23 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-krx` | 1.0.2 | active | financial-analyst | 2026-09-11 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-law` | 1.0.2 | active | strategy-analyst | 2026-08-09 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `k-opendata` | 1.2.2 | active | hs-classification-specialist | 2026-09-03 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-audit` | 1.0.1 | active | i18n-specialist | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-formatting` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-layout` | 1.1.1 | active | i18n-specialist | 2026-11-06 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-locale-config` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-dart` | 2.1.3 | active | public-data-analyst | 2026-08-09 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-ecos` | 1.0.1 | active | public-data-analyst | 2026-09-11 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-kosis` | 1.0.3 | active | public-data-analyst | 2026-08-23 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-krx` | 1.0.3 | active | public-data-analyst | 2026-09-11 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-law` | 1.0.3 | active | public-data-analyst | 2026-08-09 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `k-opendata` | 1.2.3 | active | public-data-analyst | 2026-09-03 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `landed-cost-calculation` | 1.0.0 | active | logistics-coordinator | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `logistics-coordination` | 1.1.0 | active | logistics-coordinator | 2026-08-16 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `market-entry-strategy` | 1.0.0 | active | market-entry-strategist | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `meeting-facilitation` | 1.4.4 | active | pm | 2026-09-26 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
+| `meeting-facilitation` | 1.5.0 | active | pm | 2026-11-10 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
-| `platform-skill-lifecycle-manager` | 1.0.2 | active | pm | 2026-05-31 | — | Mirrored 2026-09-04 from .claude/skills |
+| `platform-skill-lifecycle-manager` | 1.0.3 | active | pm | 2026-11-08 | — | Mirrored 2026-09-04 from .claude/skills |
 | `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `roo-qualification-worksheet` | 1.0.0 | active | fta-origin-analyst | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
@@ -69,14 +69,14 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `skill-lifecycle-manager` | 1.5.0 | active | pm | 2026-09-21 | — | Skill Request Workflow (agent-initiated, PM-approved) + Deprecation & Removal |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
-| `sync` | 1.9.0 | active | pm | 2026-11-07 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `sync` | 1.10.0 | active | automation-engineer | 2026-11-18 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `trade-documentation-checklist` | 1.0.0 | active | trade-documentation-specialist | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
 | `ui-ux-design-intelligence` | 1.0.1 | active | pm | 2026-09-06 | — | Promoted from co-design: component design, visual hierarchy, WCAG checklist; enabled by design-foundation |
 | `update-bun-packages` | 1.3.1 | active | pm | 2026-09-09 | — | Owns Bun dependency updates and root/common/variant alignment via sync-template-deps.ts --apply |
-| `zod-contract-gate` | 1.0.2 | active | architect | 2026-08-06 | — | Defines Zod runtime schema validation patterns and contract safety rules |
-| `design-foundation` | 1.1.0 | active | architect | 2026-09-26 | — | — |
+| `zod-contract-gate` | 1.0.3 | active | contract-gate-engineer | 2026-11-12 | — | Defines Zod runtime schema validation patterns and contract safety rules |
+| `design-foundation` | 1.1.1 | active | design-system-lead | 2026-11-12 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
 | `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |

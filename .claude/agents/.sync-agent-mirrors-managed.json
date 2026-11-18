@@ -1,7 +1,10 @@
 {
   "version": 1,
   "generated": [
+    "automation-engineer",
+    "contract-gate-engineer",
     "customs-duty-drawback-specialist",
+    "design-system-lead",
     "export-control-compliance-specialist",
     "foreign-regulatory-intelligence-analyst",
     "fta-origin-analyst",
@@ -11,6 +14,7 @@
     "logistics-coordinator",
     "market-entry-strategist",
     "pm",
+    "public-data-analyst",
     "trade-documentation-specialist"
   ]
 }
