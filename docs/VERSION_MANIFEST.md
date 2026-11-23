@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-18T18:18:16.844Z
+**Generated**: 2026-11-23T18:17:30.003Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,10 +19,10 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | N/A |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | N/A |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | N/A |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
 | foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | fta-origin-analyst | agents/fta-origin-analyst.md | high | claude-opus-5-5 | 2026-11-10 |
@@ -31,8 +31,8 @@
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | claude-haiku-5-5 | 2026-11-10 |
 | market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | N/A |
+| pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-11-18 |
+| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 
 ---
