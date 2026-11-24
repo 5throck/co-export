@@ -42,10 +42,10 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `fta-origin-determination` | 1.0.0 | active | fta-origin-analyst | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
 | `halal-certification-workflow` | 1.0.0 | active | halal-certification-specialist | 2026-08-16 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `handbook` | 0.6.0 | active | pm | 2026-09-20 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `handbook` | 0.6.2 | active | pm | 2026-09-20 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `hs-classification-workflow` | 1.0.1 | active | hs-classification-specialist | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `i18n-audit` | 1.0.1 | active | i18n-specialist | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `i18n-audit` | 1.0.2 | active | i18n-specialist | 2026-11-19 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-formatting` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-layout` | 1.1.1 | active | i18n-specialist | 2026-11-06 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-locale-config` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Added by fleet resync reconcile backfill (2026-09-22) |
@@ -58,7 +58,7 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `landed-cost-calculation` | 1.0.0 | active | logistics-coordinator | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `logistics-coordination` | 1.1.0 | active | logistics-coordinator | 2026-08-16 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `market-entry-strategy` | 1.0.0 | active | market-entry-strategist | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `meeting-facilitation` | 1.5.0 | active | pm | 2026-11-10 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
+| `meeting-facilitation` | 1.6.0 | active | pm | 2026-11-21 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.0.3 | active | pm | 2026-11-08 | — | Mirrored 2026-09-04 from .claude/skills |
 | `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |

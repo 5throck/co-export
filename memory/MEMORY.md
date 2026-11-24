@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-25](2026-11-25.md) | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-013 family) |
 | [2026-11-24](2026-11-24.md) | fix(agents): regenerate .claude/agents/pm.md mirror to registry-resolved projection v1.3.0 (T-20261124-002) |
 | [2026-11-19](2026-11-19.md) | chore(upgrade): template 0.30.0 wave delivery (STEP I, dry-run clean) |
 | [2026-11-18](2026-11-18.md) | chore(sync): land 2026-11-10 sweep residue — settings/configs and helpers deletion per provenance audit |
