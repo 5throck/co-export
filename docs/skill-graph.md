@@ -28,10 +28,10 @@
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
 | `root/graft` | L3 | 1.0.0 | — | — | — | — | — |
 | `root/halal-certification-workflow` | L3 | 1.0.0 | root/halal-certification-specialist | — | root/export-control-screening (follows), root/hs-classification-workflow (composes_with), root/market-entry-strategy (composes_with) | — | — |
-| `root/handbook` | L3 | 0.6.0 | — | — | — | — | — |
+| `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
 | `root/hs-classification-workflow` | L3 | 1.0.1 | root/hs-classification-specialist | — | root/fta-origin-determination (follows), root/landed-cost-calculation (composes_with), root/logistics-coordination (composes_with), root/market-entry-strategy (composes_with), root/roo-qualification-worksheet (follows), root/trade-documentation-checklist (composes_with) | — | — |
-| `root/i18n-audit` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-audit` | L3 | 1.0.2 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-layout` | L3 | 1.1.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
@@ -44,7 +44,7 @@
 | `root/landed-cost-calculation` | L3 | 1.0.0 | root/hs-classification-specialist, root/logistics-coordinator | — | root/hs-classification-workflow (composes_with), root/logistics-coordination (composes_with) | — | — |
 | `root/logistics-coordination` | L3 | 1.1.0 | root/logistics-coordinator | — | root/landed-cost-calculation (composes_with), root/market-entry-strategy (follows) | — | — |
 | `root/market-entry-strategy` | L3 | 1.0.0 | root/market-entry-strategist | — | root/foreign-regulation-monitoring (follows) | — | — |
-| `root/meeting-facilitation` | L3 | 1.5.0 | — | — | — | — | — |
+| `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
@@ -281,7 +281,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-24), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-25), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/ci-triage, root/customs-duty-drawback-workflow, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/export-control-screening, root/finishing-a-development-branch, root/foreign-regulation-monitoring, root/fta-origin-determination, root/gateguard, root/graft, root/halal-certification-workflow, root/handbook, root/handbook-sync-audit, root/hs-classification-workflow, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/landed-cost-calculation, root/logistics-coordination, root/market-entry-strategy, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/roo-qualification-worksheet … and 14 more
