@@ -22,7 +22,7 @@
 | `root/evidence-ledger` | L3 | 1.1.1 | — | — | root/documentation-writing (follows), root/research-analysis (follows) | — | — |
 | `root/explain-me` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/export-control-screening` | L3 | 1.0.0 | root/export-control-compliance-specialist | — | root/fta-origin-determination (composes_with), root/halal-certification-workflow (composes_with), root/hs-classification-workflow (composes_with), root/hs-classification-workflow (follows), root/market-entry-strategy (composes_with), root/roo-qualification-worksheet (composes_with) | — | — |
-| `root/finishing-a-development-branch` | L3 | 1.0.3 | — | — | — | — | — |
+| `root/finishing-a-development-branch` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/foreign-regulation-monitoring` | L3 | 1.0.0 | root/foreign-regulatory-intelligence-analyst | — | root/export-control-screening (follows), root/fta-origin-determination (composes_with), root/halal-certification-workflow (composes_with), root/hs-classification-workflow (composes_with) | — | — |
 | `root/fta-origin-determination` | L3 | 1.0.0 | root/fta-origin-analyst | — | root/halal-certification-workflow (follows), root/logistics-coordination (composes_with), root/market-entry-strategy (composes_with), root/trade-documentation-checklist (follows) | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
@@ -45,8 +45,8 @@
 | `root/logistics-coordination` | L3 | 1.1.0 | root/logistics-coordinator | — | root/landed-cost-calculation (composes_with), root/market-entry-strategy (follows) | — | — |
 | `root/market-entry-strategy` | L3 | 1.0.0 | root/market-entry-strategist | — | root/foreign-regulation-monitoring (follows) | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
-| `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
-| `root/platform-skill-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
+| `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
+| `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/roo-qualification-worksheet` | L3 | 1.0.0 | root/fta-origin-analyst | — | root/halal-certification-workflow (follows) | — | — |
