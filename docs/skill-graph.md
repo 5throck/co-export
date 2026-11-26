@@ -10,19 +10,19 @@
 
 | Skill (scope/name) | Layer | Version | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
-| `root/accessibility-audit` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/accessibility-audit` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
-| `root/ci-triage` | L3 | 0.2.0 | root/automation-engineer | — | — | — | — |
+| `root/ci-triage` | L3 | 0.2.1 | root/automation-engineer | — | — | — | — |
 | `root/customs-duty-drawback-workflow` | L3 | 1.0.0 | root/customs-duty-drawback-specialist | — | root/landed-cost-calculation (follows) | — | — |
-| `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/decision-record` | L3 | 1.1.1 | — | — | root/documentation-writing (composes_with), root/evidence-ledger (composes_with) | — | — |
 | `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.1 | root/design-system-lead | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
-| `root/evidence-ledger` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/evidence-ledger` | L3 | 1.1.1 | — | — | root/documentation-writing (follows), root/research-analysis (follows) | — | — |
 | `root/explain-me` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/export-control-screening` | L3 | 1.0.0 | root/export-control-compliance-specialist | — | root/fta-origin-determination (composes_with), root/halal-certification-workflow (composes_with), root/hs-classification-workflow (composes_with), root/hs-classification-workflow (follows), root/market-entry-strategy (composes_with), root/roo-qualification-worksheet (composes_with) | — | — |
-| `root/finishing-a-development-branch` | L3 | 1.0.2 | — | — | — | — | — |
+| `root/finishing-a-development-branch` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/foreign-regulation-monitoring` | L3 | 1.0.0 | root/foreign-regulatory-intelligence-analyst | — | root/export-control-screening (follows), root/fta-origin-determination (composes_with), root/halal-certification-workflow (composes_with), root/hs-classification-workflow (composes_with) | — | — |
 | `root/fta-origin-determination` | L3 | 1.0.0 | root/fta-origin-analyst | — | root/halal-certification-workflow (follows), root/logistics-coordination (composes_with), root/market-entry-strategy (composes_with), root/trade-documentation-checklist (follows) | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
@@ -50,10 +50,10 @@
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/roo-qualification-worksheet` | L3 | 1.0.0 | root/fta-origin-analyst | — | root/halal-certification-workflow (follows) | — | — |
-| `root/script-lifecycle-manager` | L3 | 1.2.2 | root/automation-engineer | — | — | — | — |
+| `root/script-lifecycle-manager` | L3 | 1.2.3 | root/automation-engineer | — | — | — | — |
 | `root/security-scan` | L3 | 1.3.0 | — | — | — | — | — |
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
-| `root/skill-lifecycle-manager` | L3 | 1.5.0 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
+| `root/skill-lifecycle-manager` | L3 | 1.5.1 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/sync` | L3 | 1.10.0 | root/automation-engineer | — | — | — | — |
@@ -281,7 +281,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-26), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-27), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/ci-triage, root/customs-duty-drawback-workflow, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/export-control-screening, root/finishing-a-development-branch, root/foreign-regulation-monitoring, root/fta-origin-determination, root/gateguard, root/graft, root/halal-certification-workflow, root/handbook, root/handbook-sync-audit, root/hs-classification-workflow, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/landed-cost-calculation, root/logistics-coordination, root/market-entry-strategy, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/roo-qualification-worksheet … and 14 more

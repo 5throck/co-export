@@ -35,7 +35,7 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "6eaccc6bf51a0094",
+      "content_hash": "3d22df2644d244dc",
       "version": "1.1.1",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
@@ -61,7 +61,7 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "3bc21fea6615eb64",
+      "content_hash": "bd0e991736fdeb60",
       "version": "1.1.1",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
@@ -74,7 +74,7 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "0def719b03a44a55",
+      "content_hash": "c8ce216eccd7dcb1",
       "version": "1.1.1",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
@@ -87,7 +87,7 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "e016c20d5aefef63",
+      "content_hash": "c1d597c75d964c2a",
       "version": "1.1.2",
       "mirrors": [
         "agents/fta-origin-analyst.md"
@@ -100,7 +100,7 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "6b3c4f7e5df23f2b",
+      "content_hash": "142ba13907aaac50",
       "version": "1.1.1",
       "mirrors": [
         "agents/halal-certification-specialist.md"
@@ -113,7 +113,7 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "7fe9fcd7e1c0ad13",
+      "content_hash": "e16ce0b9d607ff56",
       "version": "1.2.1",
       "mirrors": [
         "agents/hs-classification-specialist.md"
@@ -139,7 +139,7 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "203f43e42f2c41ff",
+      "content_hash": "9d1eb91bb3421301",
       "version": "1.2.1",
       "mirrors": [
         "agents/logistics-coordinator.md"
@@ -152,7 +152,7 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "dad442070a604e6e",
+      "content_hash": "702adcec990df12c",
       "version": "1.1.1",
       "mirrors": [
         "agents/market-entry-strategist.md"
@@ -191,7 +191,7 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "1ffdc569a6cdec37",
+      "content_hash": "7d4d13a9d7bacf87",
       "version": "1.2.1",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
@@ -324,8 +324,8 @@
       "name": "accessibility-audit",
       "scope": "root",
       "capability": "accessibility-audit",
-      "content_hash": "aa244933ce706aa7",
-      "version": "1.1.0",
+      "content_hash": "9e6da04e275eb51c",
+      "version": "1.1.1",
       "mirrors": [
         "skills/accessibility-audit/SKILL.md",
         ".claude/skills/accessibility-audit/SKILL.md",
@@ -378,8 +378,8 @@
       "name": "ci-triage",
       "scope": "root",
       "capability": "ci-triage",
-      "content_hash": "c10cba25e7560168",
-      "version": "0.2.0",
+      "content_hash": "cbe9a9ebb62132b3",
+      "version": "0.2.1",
       "mirrors": [
         "skills/ci-triage/SKILL.md",
         ".claude/skills/ci-triage/SKILL.md",
@@ -414,8 +414,8 @@
       "name": "decision-record",
       "scope": "root",
       "capability": "decision-record",
-      "content_hash": "af9dd89ccdeec7b2",
-      "version": "1.1.0",
+      "content_hash": "9ab86a0df2bafd06",
+      "version": "1.1.1",
       "mirrors": [
         "skills/decision-record/SKILL.md",
         ".claude/skills/decision-record/SKILL.md",
@@ -486,8 +486,8 @@
       "name": "evidence-ledger",
       "scope": "root",
       "capability": "evidence-ledger",
-      "content_hash": "7c15e880b454b203",
-      "version": "1.1.0",
+      "content_hash": "36811a0d5b7d9757",
+      "version": "1.1.1",
       "mirrors": [
         "skills/evidence-ledger/SKILL.md",
         ".claude/skills/evidence-ledger/SKILL.md",
@@ -541,7 +541,7 @@
       "scope": "root",
       "capability": "finishing-a-development-branch",
       "content_hash": "7aa95cd39dce01f1",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "mirrors": [
         "skills/finishing-a-development-branch/SKILL.md",
         ".claude/skills/finishing-a-development-branch/SKILL.md",
@@ -864,7 +864,7 @@
       "name": "k-opendata",
       "scope": "root",
       "capability": "k-opendata",
-      "content_hash": "9a7fbbb322def552",
+      "content_hash": "dbbaa0ce3fb9407b",
       "version": "1.2.3",
       "mirrors": [
         "skills/k-opendata/SKILL.md",
@@ -882,7 +882,7 @@
       "name": "landed-cost-calculation",
       "scope": "root",
       "capability": "landed-cost-calculation",
-      "content_hash": "4cc9ee60fa091d38",
+      "content_hash": "ee562f3763c2c51b",
       "version": "1.0.0",
       "mirrors": [
         "skills/landed-cost-calculation/SKILL.md",
@@ -1044,8 +1044,8 @@
       "name": "script-lifecycle-manager",
       "scope": "root",
       "capability": "script-lifecycle-manager",
-      "content_hash": "ff4bf06dcbc99aac",
-      "version": "1.2.2",
+      "content_hash": "219618bff7c66983",
+      "version": "1.2.3",
       "mirrors": [
         "skills/script-lifecycle-manager/SKILL.md",
         ".claude/skills/script-lifecycle-manager/SKILL.md",
@@ -1098,8 +1098,8 @@
       "name": "skill-lifecycle-manager",
       "scope": "root",
       "capability": "skill-lifecycle-manager",
-      "content_hash": "883308f6fa2d77b7",
-      "version": "1.5.0",
+      "content_hash": "0cadfa104f83e706",
+      "version": "1.5.1",
       "mirrors": [
         "skills/skill-lifecycle-manager/SKILL.md",
         ".claude/skills/skill-lifecycle-manager/SKILL.md",
@@ -2735,6 +2735,30 @@
       }
     },
     {
+      "type": "composes_with",
+      "from": "skill:root/decision-record",
+      "to": "skill:root/documentation-writing",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/decision-record/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/decision-record",
+      "to": "skill:root/evidence-ledger",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/decision-record/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
       "type": "references",
       "from": "skill:root/decision-record",
       "to": "skill:root/evidence-ledger",
@@ -2827,6 +2851,28 @@
       "from": "skill:root/evidence-ledger",
       "to": "skill:root/decision-record",
       "source": "prose"
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/evidence-ledger",
+      "to": "skill:root/documentation-writing",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/evidence-ledger/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/evidence-ledger",
+      "to": "skill:root/research-analysis",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/evidence-ledger/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
     },
     {
       "type": "used_by",
