@@ -2,4 +2,4 @@ variant=co-export
 version=0.30.0
 platform=all
 country=KR
-upgraded=2026-11-24T18:17:33.558Z
+upgraded=2026-11-26T04:42:19.157Z
