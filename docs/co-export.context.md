@@ -142,8 +142,6 @@ PM (Phase 0: triage + scope)
 4. **PR required** — all project changes via `/sync`; never direct push to main.
 <!-- END VARIANT-INJECT -->
 
----
-
 ## File Organization Policy
 
 ### Recommended Folder Structure (co-export)
@@ -223,6 +221,6 @@ Key rules:
 
 ## Template Provenance
 
-- **Template-Version**: 0.31.0
+- **Template-Version**: 0.32.2
 - **Template-Variant**: co-export
 - **Target-Jurisdiction**: KR
