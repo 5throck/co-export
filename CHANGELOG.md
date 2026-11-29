@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 
 ## [Unreleased]
+- **[2026-11-29]**: docs(readme): refresh README.md + README_ko.md to current capabilities (T-20261129-027) — What's New (2026-11) block, 17 domain skills + 6 Korea public-data skills grouped inventory, automation/scripts overview, testing & CI surface, documentation map; fixed phantom reference to project-local variant-governance-rules.ts (L0-only); EN/KO hash-sync updated.
+
 - **[2026-11-27]**: chore(upgrade): template sync v0.31.0 (34 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.31.0)
 
 - **[2026-11-18]**: chore(upgrade): template sync v0.30.0 (293 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.30.0)
