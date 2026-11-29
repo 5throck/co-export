@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: 01ab4abba50e9ef73f51f9d6dd1add261b719cab1a4daaecd28441d685032cd9
+content_hash: 402acc74681133337bb885737a460cffaff005ff2b0839d7f967da6e00a434df
 ---
 
 # co-export
@@ -12,6 +12,13 @@ content_hash: 01ab4abba50e9ef73f51f9d6dd1add261b719cab1a4daaecd28441d685032cd9
 ## Overview
 
 Structured trade-consulting engagement methodology with 4-phase delivery: (1) Regulatory intelligence gathering and HS/FTA classification, (2) Compliance cross-check with export-control and foreign-regulatory screening, (3) Market-entry strategy refinement and trade-documentation preparation, (4) Logistics coordination and post-shipment drawback filing. Each phase includes a client sign-off gate before proceeding to execution.
+
+## What's New (2026-11)
+
+- **Template sync v0.31.0** (2026-11-27) — 34 files delivered from the workspace template line.
+- **Template sync v0.30.0** (2026-11-18) — 293 files delivered (largest delivery wave this month).
+- **Template sync v0.27.0** (2026-11-01) — 30 files delivered.
+- **README refreshed to current capabilities** (2026-11-29) — Korea public-data skills, landed-cost convention, and 17-skill domain inventory now documented.
 
 ## Quick Start
 
@@ -46,17 +53,43 @@ Your partners consist of specialized agents, each with a distinct role. The **Pr
 | **market-entry-strategist** | Overseas market entry strategy, buyer discovery, and market research | medium | inherit |
 | **trade-documentation-specialist** | Trade documentation and customs clearance paperwork specialist | medium | inherit |
 
-## Skills
+Additional delivered definitions in `agents/`: `i18n-specialist` (locale documentation, Korean plain-language output) and `public-data-analyst` (owns the Korea public-data skills below).
 
-- **customs-duty-drawback-workflow**: Guides the Customs Duty Drawback Specialist through refund-eligible raw material determination, individual refund vs. simplified fixed-rate refund method selection, usage-rate calculation support, and refund-application deadline tracking under the Act on Special Cases Concerning the Refund of Customs Duties Levied on Raw Materials for Export. Keeps drawback claims clearly separated from ordinary Customs Act erroneous-payment refunds.
-- **export-control-screening**: Guides the Export Control & Sanctions Screening Specialist through strategic-item classification, catch-all end-use/end-user assessment, and denied-party/sanctions screening. The highest-consequence workflow on the team — escalation discipline is mandatory.
-- **foreign-regulation-monitoring**: Guides the Foreign Regulatory Intelligence Analyst through tracking US/China/EU import regulation, tariff, and trade-defense changes, with strict source attribution and staleness disclosure so downstream compliance work isn't built on outdated destination-market context.
-- **fta-origin-determination**: Guides the FTA/Origin Analyst through determining whether goods qualify for preferential tariff treatment under a specific Free Trade Agreement — origin criterion selection, non-originating material assessment, and origin certification method identification.
-- **halal-certification-workflow**: Guides the Halal Certification Specialist through determining whether halal certification is required for a destination market and product category, identifying the recognized certifying body (JAKIM, BPJPH/MUI, ESMA, GSO), and mapping the certification/audit process and renewal cycle.
-- **hs-classification-workflow**: Guides the HS Classification Specialist through GRI-ordered Harmonized System classification, customs valuation basis determination, and tariff rate lookup. Ensures classification reasoning is reproducible and defensible under a customs post-clearance audit.
-- **logistics-coordination**: Guides the Logistics Coordinator through Incoterms term selection (2020 default, with 2000/2010 version recognition for legacy contracts), freight mode/forwarder comparison, and bonded-warehouse/customs clearance logistics planning, ending in final engagement delivery handoff.
-- **market-entry-strategy**: Guides the Market Entry Strategist through destination-market demand assessment, competitive landscape analysis, entry channel comparison, and buyer/distributor discovery — synthesized with compliance findings into a single go-to-market recommendation.
-- **trade-documentation-checklist**: Guides the Trade Documentation Specialist through assembling a complete, internally consistent trade document package (invoice, packing list, B/L, certificate of origin) and reviewing letter-of-credit terms against UCP 600 for discrepancy risk.
+## Capabilities — Skills Inventory
+
+53 registered skills (`skills/SKILLS.md`); 17 of them are co-export domain skills, the rest are common workspace skills. Domain skills grouped by capability:
+
+### Trade-Compliance Workflows
+
+| Skill | What it does |
+|-------|--------------|
+| `hs-classification-workflow` | GRI-ordered HS classification, customs valuation basis, tariff rate lookup |
+| `fta-origin-determination` | Preferential-tariff qualification: origin criteria, non-originating materials, certification method |
+| `roo-qualification-worksheet` | Per-shipment Rules of Origin worksheet — auditable artifact for post-clearance audits |
+| `export-control-screening` | Strategic-item classification, catch-all assessment, denied-party/sanctions screening |
+| `customs-duty-drawback-workflow` | Refund-eligible raw materials, refund-method selection, deadline tracking |
+| `foreign-regulation-monitoring` | US/China/EU regulation, tariff, and trade-defense tracking with source attribution |
+| `halal-certification-workflow` | Requirement determination, certifying-body recognition, audit/renewal mapping |
+| `trade-documentation-checklist` | Complete document package assembly + L/C review against UCP 600 |
+| `landed-cost-calculation` | Formula-ledger landed-cost convention — arithmetic executed by script, never by the agent |
+
+### Engagement Delivery
+
+| Skill | What it does |
+|-------|--------------|
+| `logistics-coordination` | Incoterms selection, freight/forwarder comparison, bonded-warehouse planning |
+| `market-entry-strategy` | Demand assessment, competitive landscape, entry channels, buyer/distributor discovery |
+
+### Korea Public-Data API Skills
+
+| Skill | Source |
+|-------|--------|
+| `k-dart` | FSS DART OpenAPI — corporate disclosures, financial statements |
+| `k-ecos` | Bank of Korea ECOS — base rate, FX, money supply, GDP, 100 key indicators |
+| `k-kosis` | Statistics Korea KOSIS — population, price indices, macro indicators |
+| `k-krx` | KRX Data Marketplace — KOSPI/KOSDAQ trading, ETF/ETN, bonds, derivatives |
+| `k-law` | Ministry of Government Legislation — statutes, precedents, ordinances |
+| `k-opendata` | data.go.kr gateway — incl. verified Korea Customs Service trade statistics |
 
 ## How to Collaborate
 
@@ -84,6 +117,36 @@ Our daily operations are driven by slash commands (registered as Skills by Claud
 - `/memlog "summary"` — Append a summary to today's session log.
 - `/meeting` — retired 2026-09-26; invoke the `meeting-facilitation` skill explicitly for a structured, inline multi-agent discussion.
 
+## Automation & Scripts
+
+Scripts are Bun/TypeScript, registered in `scripts/SCRIPTS.md`. Common entry points (`bun run <alias>`):
+
+- `bun run audit` — workspace audit gate (`scripts/audit.ts`).
+- `bun run dev-sync` — the single mandatory commit/push/PR pathway (`scripts/dev-sync.ts`).
+- `bun run qa-gate` — quality-gate battery before landing.
+- `bun run test` / `test:unit` / `test:e2e` / `test:full` — template-infrastructure suites via `scripts/test-runner.ts`.
+- `bun run agent:create|agent:list|agent:delete|agent:verify` — agent roster management.
+- `bun run readme-lifecycle-audit` / `translate-readme` — README lifecycle and EN↔KO parity.
+
+## Testing & CI
+
+- **Local suites**: `bun scripts/test-runner.ts` (unit / integration / scenarios) — the runner is the CI surface; no project-specific cases are currently registered.
+- **CI** (`.github/workflows/ci.yml`): **Documentation Audit** (`bun scripts/audit.ts`), **Dependency Audit** (vulnerability scan + external-dependency manifest gate), **Secret Scan** (gitleaks), **Unit Tests** (multi-OS matrix). Manual full runs via `workflow_dispatch`.
+
+## Documentation Map
+
+| Path | Contents |
+|------|----------|
+| `docs/context.md` / `docs/co-export.context.md` | Architecture SSOT — workflow, standards, phase mapping, output destinations |
+| `docs/phase-definitions.md` | The 4-phase engagement workflow definition |
+| `docs/export-engagement-checklist.md` | End-to-end engagement checklist |
+| `docs/tariff-dataset-schema.md` / `.json` | Tariff dataset schema |
+| `docs/countries/KR.md` | Korea country profile (supported: KR) |
+| `docs/user-guide.md` / `docs/user-guide_ko.md` | User guide (EN/KO pair) |
+| `docs/security.md` | Security policies and reporting |
+| `docs/decisions/`, `docs/designs/`, `docs/specs/`, `docs/governance/` | Decision records, design docs, spec registry, RACI |
+| `docs/VERSION_MANIFEST.md` | Skill/script version registry |
+
 ## Variant Type
 
 **Type**: consulting
@@ -96,8 +159,8 @@ This variant focuses on AI-assisted trade and regulatory compliance consulting e
 - **Beta Duration**: 0/2 months
 - **Additional Checks**: Pending
 
-See `scripts/helpers/variant-governance-rules.ts` for promotion criteria.
+Promotion criteria are defined by the workspace-level `scripts/helpers/variant-governance-rules.ts` (L0); this project's lifecycle state is tracked in `variant.json`.
 
 ---
 
-*Last Updated: 2026-11-10*
+*Last Updated: 2026-11-29*

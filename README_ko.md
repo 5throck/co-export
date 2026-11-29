@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-translated_from_hash: 01ab4abba50e9ef73f51f9d6dd1add261b719cab1a4daaecd28441d685032cd9
+translated_from_hash: 402acc74681133337bb885737a460cffaff005ff2b0839d7f967da6e00a434df
 lang: ko
 lang_reason: source-material
 ---
@@ -13,7 +13,14 @@ lang_reason: source-material
 
 ## 개요
 
-구조화된 무역 컨설팅 참여 방법론(4단계交付): (1) 규제 정보 수집 및 HS/FTA 분류, (2) 수출 통제 및 해외 규제 스크리닝을 통한 컴플라이언스 교차 검증, (3) 시장 진입 전략 정교화 및 무역 서류 준비, (4) 물류 조정 및 출하 후 관세 환급 청구. 각 단계는 실행으로 진행하기 전에 클라이언트 승인 게이트를 포함합니다.
+구조화된 무역 컨설팅 참여 방법론(4단계 제공): (1) 규제 정보 수집 및 HS/FTA 분류, (2) 수출 통제 및 해외 규제 스크리닝을 통한 컴플라이언스 교차 검증, (3) 시장 진입 전략 정교화 및 무역 서류 준비, (4) 물류 조정 및 출하 후 관세 환급 청구. 각 단계는 실행으로 진행하기 전에 클라이언트 승인 게이트를 포함합니다.
+
+## 새 소식 (2026-11)
+
+- **템플릿 동기화 v0.31.0** (2026-11-27) — 워크스페이스 템플릿 라인에서 34개 파일 전달.
+- **템플릿 동기화 v0.30.0** (2026-11-18) — 293개 파일 전달(이달 최대 전달 웨이브).
+- **템플릿 동기화 v0.27.0** (2026-11-01) — 30개 파일 전달.
+- **README 현재 역량 기준 갱신** (2026-11-29) — 한국 공공데이터 스킬, landed-cost 계산 규약, 17개 도메인 스킬 인벤토리 문서화.
 
 ## 빠른 시작
 
@@ -48,17 +55,43 @@ lang_reason: source-material
 | **market-entry-strategist** | Overseas market entry strategy, buyer discovery, and market research | medium | inherit |
 | **trade-documentation-specialist** | Trade documentation and customs clearance paperwork specialist | medium | inherit |
 
-## 스킬
+`agents/`에 추가로 전달된 정의: `i18n-specialist`(로케일 문서화, 한국어 쉬운 표현 출력), `public-data-analyst`(아래 한국 공공데이터 스킬 담당).
 
-- **customs-duty-drawback-workflow**: Guides the Customs Duty Drawback Specialist through refund-eligible raw material determination, individual refund vs. simplified fixed-rate refund method selection, usage-rate calculation support, and refund-application deadline tracking under the Act on Special Cases Concerning the Refund of Customs Duties Levied on Raw Materials for Export. Keeps drawback claims clearly separated from ordinary Customs Act erroneous-payment refunds.
-- **export-control-screening**: Guides the Export Control & Sanctions Screening Specialist through strategic-item classification, catch-all end-use/end-user assessment, and denied-party/sanctions screening. The highest-consequence workflow on the team — escalation discipline is mandatory.
-- **foreign-regulation-monitoring**: Guides the Foreign Regulatory Intelligence Analyst through tracking US/China/EU import regulation, tariff, and trade-defense changes, with strict source attribution and staleness disclosure so downstream compliance work isn't built on outdated destination-market context.
-- **fta-origin-determination**: Guides the FTA/Origin Analyst through determining whether goods qualify for preferential tariff treatment under a specific Free Trade Agreement — origin criterion selection, non-originating material assessment, and origin certification method identification.
-- **halal-certification-workflow**: Guides the Halal Certification Specialist through determining whether halal certification is required for a destination market and product category, identifying the recognized certifying body (JAKIM, BPJPH/MUI, ESMA, GSO), and mapping the certification/audit process and renewal cycle.
-- **hs-classification-workflow**: Guides the HS Classification Specialist through GRI-ordered Harmonized System classification, customs valuation basis determination, and tariff rate lookup. Ensures classification reasoning is reproducible and defensible under a customs post-clearance audit.
-- **logistics-coordination**: Guides the Logistics Coordinator through Incoterms term selection (2020 default, with 2000/2010 version recognition for legacy contracts), freight mode/forwarder comparison, and bonded-warehouse/customs clearance logistics planning, ending in final engagement delivery handoff.
-- **market-entry-strategy**: Guides the Market Entry Strategist through destination-market demand assessment, competitive landscape analysis, entry channel comparison, and buyer/distributor discovery — synthesized with compliance findings into a single go-to-market recommendation.
-- **trade-documentation-checklist**: Guides the Trade Documentation Specialist through assembling a complete, internally consistent trade document package (invoice, packing list, B/L, certificate of origin) and reviewing letter-of-credit terms against UCP 600 for discrepancy risk.
+## 역량 — 스킬 인벤토리
+
+53개의 등록된 스킬(`skills/SKILLS.md`), 그중 17개가 co-export 도메인 스킬이고 나머지는 공통 워크스페이스 스킬입니다. 도메인 스킬을 역량별로 묶어 한 줄씩 요약했습니다:
+
+### 무역 컴플라이언스 워크플로
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `hs-classification-workflow` | GRI 순서의 HS 분류, 관세 가치 기준, 관세율 조회 |
+| `fta-origin-determination` | 특혜관세 적용 판정: 원산지 기준, 비원산지 자재, 원산지 증명 방식 |
+| `roo-qualification-worksheet` | 선적별 원산지 규정 적용 워크시트 — 세관 사후심사 대응 감사 자료 |
+| `export-control-screening` | 전략물자 분류, 캐치올 평가, 거래상대방/제재 스크리닝 |
+| `customs-duty-drawback-workflow` | 환급 대상 원자재 판정, 환급 방식 선택, 청구 기한 관리 |
+| `foreign-regulation-monitoring` | 미·중·EU 수입 규제·관세·무역방어 변화 추적(엄격한 출처 표기) |
+| `halal-certification-workflow` | 인증 필요 여부 판정, 인증기관 인지, 심사/갱신 절차 매핑 |
+| `trade-documentation-checklist` | 완결 서류 패키지 조립 + UCP 600 기준 L/C 불일치 리스크 검토 |
+| `landed-cost-calculation` | 공식 원장 기반 landed-cost 계산 규약 — 산술은 스크립트가 실행, 에이전트가 계산하지 않음 |
+
+### 참여 수행
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `logistics-coordination` | Incoterms 선정, 운송/포워더 비교, 보세창고·통관 물류 계획 |
+| `market-entry-strategy` | 수요 평가, 경쟁 환경, 진입 채널, 바이어/유통사 발굴 |
+
+### 한국 공공데이터 API 스킬
+
+| 스킬 | 출처 |
+|------|------|
+| `k-dart` | 금융감독원 DART OpenAPI — 기업 공시, 재무제표 |
+| `k-ecos` | 한국은행 ECOS — 기준금리, 환율, 통화량, GDP, 100대 통계지표 |
+| `k-kosis` | 통계청 KOSIS — 인구, 물가지수, 거시 경제 지표 |
+| `k-krx` | KRX 데이터 마켓플레이스 — KOSPI/KOSDAQ 거래, ETF/ETN, 채권, 파생상품 |
+| `k-law` | 법제처 — 법령, 판례, 조례 |
+| `k-opendata` | data.go.kr 통합 게이트웨이 — 검증된 관세청 무역통계 엔드포인트 포함 |
 
 ## 협업 방법
 
@@ -86,6 +119,36 @@ lang_reason: source-material
 - `/memlog "summary"` — 오늘 세션 로그에 요약 추가.
 - `/meeting` — 2026-09-26부로 폐지되었습니다; 구조화된 인라인 다중 에이전트 토론은 `meeting-facilitation` 스킬을 명시적으로 호출하세요.
 
+## 자동화 및 스크립트
+
+스크립트는 Bun/TypeScript 기반이며 `scripts/SCRIPTS.md`에 등록됩니다. 주요 진입점(`bun run <alias>`):
+
+- `bun run audit` — 워크스페이스 감사 게이트(`scripts/audit.ts`).
+- `bun run dev-sync` — 유일한 필수 커밋/푸시/PR 경로(`scripts/dev-sync.ts`).
+- `bun run qa-gate` — 랜딩 전 품질 게이트 배터리.
+- `bun run test` / `test:unit` / `test:e2e` / `test:full` — `scripts/test-runner.ts` 기반 템플릿 인프라 스위트.
+- `bun run agent:create|agent:list|agent:delete|agent:verify` — 에이전트 명단 관리.
+- `bun run readme-lifecycle-audit` / `translate-readme` — README 라이프사이클 및 EN↔KO 패리티.
+
+## 테스트 및 CI
+
+- **로컬 스위트**: `bun scripts/test-runner.ts` (unit / integration / scenarios) — 러너가 CI 표면이며, 현재 프로젝트 전용 케이스는 등록되어 있지 않습니다.
+- **CI** (`.github/workflows/ci.yml`): **문서 감사**(`bun scripts/audit.ts`), **의존성 감사**(취약점 스캔 + 외부 의존성 매니페스트 게이트), **시크릿 스캔**(gitleaks), **단위 테스트**(다중 OS 매트릭스). 수동 전체 실행은 `workflow_dispatch`로 가능합니다.
+
+## 문서 지도
+
+| 경로 | 내용 |
+|------|------|
+| `docs/context.md` / `docs/co-export.context.md` | 아키텍처 SSOT — 워크플로, 표준, 단계 매핑, 산출물 목적지 |
+| `docs/phase-definitions.md` | 4단계 참여 워크플로 정의 |
+| `docs/export-engagement-checklist.md` | 엔드투엔드 참여 체크리스트 |
+| `docs/tariff-dataset-schema.md` / `.json` | 관세 데이터셋 스키마 |
+| `docs/countries/KR.md` | 한국 국가 프로필(지원: KR) |
+| `docs/user-guide.md` / `docs/user-guide_ko.md` | 사용자 가이드(EN/KO 쌍) |
+| `docs/security.md` | 보안 정책 및 보고 |
+| `docs/decisions/`, `docs/designs/`, `docs/specs/`, `docs/governance/` | 결정 기록, 설계 문서, 스펙 레지스트리, RACI |
+| `docs/VERSION_MANIFEST.md` | 스킬/스크립트 버전 레지스트리 |
+
 ## 변형 유형
 
 **유형**: consulting
@@ -98,8 +161,8 @@ lang_reason: source-material
 - **베타 기간**: 0/2개월
 - **추가 검증**: 대기 중
 
-승급 기준은 `scripts/helpers/variant-governance-rules.ts`를 참조하세요.
+승급 기준은 워크스페이스 레벨의 `scripts/helpers/variant-governance-rules.ts`(L0)에 정의되어 있으며, 이 프로젝트의 라이프사이클 상태는 `variant.json`에서 추적됩니다.
 
 ---
 
-*최근 업데이트: 2026-08-09*
+*최근 업데이트: 2026-11-29*
