@@ -35,7 +35,7 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "6eaccc6bf51a0094",
+      "content_hash": "3d22df2644d244dc",
       "version": "1.1.1",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
@@ -61,7 +61,7 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "3bc21fea6615eb64",
+      "content_hash": "bd0e991736fdeb60",
       "version": "1.1.1",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
@@ -74,7 +74,7 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "0def719b03a44a55",
+      "content_hash": "c8ce216eccd7dcb1",
       "version": "1.1.1",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
@@ -87,7 +87,7 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "e016c20d5aefef63",
+      "content_hash": "c1d597c75d964c2a",
       "version": "1.1.2",
       "mirrors": [
         "agents/fta-origin-analyst.md"
@@ -100,7 +100,7 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "6b3c4f7e5df23f2b",
+      "content_hash": "142ba13907aaac50",
       "version": "1.1.1",
       "mirrors": [
         "agents/halal-certification-specialist.md"
@@ -113,7 +113,7 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "7fe9fcd7e1c0ad13",
+      "content_hash": "e16ce0b9d607ff56",
       "version": "1.2.1",
       "mirrors": [
         "agents/hs-classification-specialist.md"
@@ -139,7 +139,7 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "203f43e42f2c41ff",
+      "content_hash": "9d1eb91bb3421301",
       "version": "1.2.1",
       "mirrors": [
         "agents/logistics-coordinator.md"
@@ -152,7 +152,7 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "dad442070a604e6e",
+      "content_hash": "702adcec990df12c",
       "version": "1.1.1",
       "mirrors": [
         "agents/market-entry-strategist.md"
@@ -191,7 +191,7 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "1ffdc569a6cdec37",
+      "content_hash": "7d4d13a9d7bacf87",
       "version": "1.2.1",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
@@ -864,7 +864,7 @@
       "name": "k-opendata",
       "scope": "root",
       "capability": "k-opendata",
-      "content_hash": "9a7fbbb322def552",
+      "content_hash": "dbbaa0ce3fb9407b",
       "version": "1.2.3",
       "mirrors": [
         "skills/k-opendata/SKILL.md",
@@ -882,7 +882,7 @@
       "name": "landed-cost-calculation",
       "scope": "root",
       "capability": "landed-cost-calculation",
-      "content_hash": "4cc9ee60fa091d38",
+      "content_hash": "ee562f3763c2c51b",
       "version": "1.0.0",
       "mirrors": [
         "skills/landed-cost-calculation/SKILL.md",
@@ -1320,11 +1320,6 @@
       "layer": "L3"
     },
     {
-      "id": "term:balPayments",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
       "id": "term:ELW 일별매매정보",
       "type": "term",
       "layer": "L3"
@@ -1355,6 +1350,36 @@
       "layer": "L3"
     },
     {
+      "id": "term:KOSDAQ 시리즈 일별시세정보",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:KOSPI 시리즈 일별시세정보",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:KRX 시리즈 일별시세정보",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:SERVICE_KEY_IS_NULL",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
+      "id": "term:balPayments",
+      "type": "term",
+      "layer": "L3"
+    },
+    {
       "id": "term:expDlr",
       "type": "term",
       "layer": "L3"
@@ -1381,31 +1406,6 @@
     },
     {
       "id": "term:impWgt",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
-      "id": "term:KOSDAQ 시리즈 일별시세정보",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
-      "id": "term:KOSPI 시리즈 일별시세정보",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
-      "id": "term:KRX 시리즈 일별시세정보",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
-      "id": "term:SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
-      "type": "term",
-      "layer": "L3"
-    },
-    {
-      "id": "term:SERVICE_KEY_IS_NULL",
       "type": "term",
       "layer": "L3"
     },
@@ -5081,6 +5081,26 @@
     {
       "type": "references",
       "from": "skill:root/k-opendata",
+      "to": "term:SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-opendata/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/k-opendata",
+      "to": "term:SERVICE_KEY_IS_NULL",
+      "source": "terms-ko.json",
+      "provenance": {
+        "file": "skills/k-opendata/references/terms-ko.json",
+        "field": "terms-ko.json"
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/k-opendata",
       "to": "term:balPayments",
       "source": "terms-ko.json",
       "provenance": {
@@ -5142,26 +5162,6 @@
       "type": "references",
       "from": "skill:root/k-opendata",
       "to": "term:impWgt",
-      "source": "terms-ko.json",
-      "provenance": {
-        "file": "skills/k-opendata/references/terms-ko.json",
-        "field": "terms-ko.json"
-      }
-    },
-    {
-      "type": "references",
-      "from": "skill:root/k-opendata",
-      "to": "term:SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
-      "source": "terms-ko.json",
-      "provenance": {
-        "file": "skills/k-opendata/references/terms-ko.json",
-        "field": "terms-ko.json"
-      }
-    },
-    {
-      "type": "references",
-      "from": "skill:root/k-opendata",
-      "to": "term:SERVICE_KEY_IS_NULL",
       "source": "terms-ko.json",
       "provenance": {
         "file": "skills/k-opendata/references/terms-ko.json",
