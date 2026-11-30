@@ -1518,7 +1518,9 @@ function deriveWorkflowDocCitations(
       // Top-level docs/*.md only (user guides etc.) — designs/specs/lifecycle churn stays out.
       const vDocs = join(vDir, "docs");
       if (existsSync(vDocs)) {
-        for (const entry of readdirSync(vDocs, { withFileTypes: true }).sort((a, b) => compareCodeUnit(a.name, b.name))) {
+        for (const entry of readdirSync(vDocs, { withFileTypes: true }).sort((a, b) =>
+          compareCodeUnit(a.name, b.name),
+        )) {
           if (entry.isFile() && entry.name.endsWith(".md")) {
             scanFile(join(vDocs, entry.name), `doc:${variantName}/docs/${entry.name}`, layer);
           }
