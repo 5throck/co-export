@@ -9,7 +9,7 @@
 **Co Export** is a multi-agent consulting team for import/export trade consulting: customs classification & tariff compliance, FTA/origin certification, export control & sanctions screening, trade documentation & logistics coordination, and overseas market entry strategy.
 
 **Type**: consulting
-**Status**: beta (Phase A prototype)
+**Status**: stable
 
 ## Regulatory Scope
 
@@ -58,9 +58,9 @@ This variant follows the standard 7-phase workflow defined in [`phase-definition
 
 ## Skills
 
-Nine domain skills, one per specialist, defined in `skills/<name>/SKILL.md` and mirrored to
-`.claude/skills/`, `.gemini/skills/`, `.agents/skills/`. See [AGENTS.md § Domain Skills](../AGENTS.md)
-for the full table. Common skills inherited from `templates/common/skills/` cover research,
+Eleven domain skills defined in `skills/<name>/SKILL.md` and mirrored to
+`.claude/skills/`, `.gemini/skills/`, `.agents/skills/`. See [SKILLS.md](../skills/SKILLS.md)
+for the full registry. Common skills inherited from `templates/common/skills/` cover research,
 documentation, and lifecycle management.
 
 | Skill | Owner |
@@ -68,12 +68,16 @@ documentation, and lifecycle management.
 | `hs-classification-workflow` | hs-classification-specialist |
 | `customs-duty-drawback-workflow` | customs-duty-drawback-specialist |
 | `fta-origin-determination` | fta-origin-analyst |
+| `roo-qualification-worksheet` | fta-origin-analyst |
 | `halal-certification-workflow` | halal-certification-specialist |
 | `export-control-screening` | export-control-compliance-specialist |
 | `foreign-regulation-monitoring` | foreign-regulatory-intelligence-analyst |
 | `market-entry-strategy` | market-entry-strategist |
+| `landed-cost-calculation` | logistics-coordinator |
 | `trade-documentation-checklist` | trade-documentation-specialist |
 | `logistics-coordination` | logistics-coordinator |
+
+Platform lifecycle mirrors (registered in `AGENTS.md`): `platform-command-lifecycle-manager` — `.claude/skills/platform-command-lifecycle-manager/SKILL.md`; `platform-skill-lifecycle-manager` — `.claude/skills/platform-skill-lifecycle-manager/SKILL.md`.
 
 ---
 
@@ -115,7 +119,7 @@ PM (Phase 0: triage + scope)
  │
  ├─▶ Phase 4: logistics-coordinator (delivery/handoff coordination)
  │
- └─▶ Phase 5-6 (PM-owned): audit → /sync → PR
+ └─▶ Phase 5-6 (PM-owned): audit → /sync (automation-engineer) → landing check → PR
 ```
 
 ### Workflow Phases
@@ -127,7 +131,7 @@ PM (Phase 0: triage + scope)
 | 2 | Design Review & Approval | PM synthesizes compliance + strategy findings into a single recommendation — **USER APPROVAL REQUIRED** before Phase 3 | PM |
 | 3 | Execution | Strategy doc, trade documentation, and duty drawback (recurring, once HS is confirmed) produced | market-entry-strategist, trade-documentation-specialist, customs-duty-drawback-specialist |
 | 4 | Delivery | Logistics/Incoterms coordination and final handoff | logistics-coordinator |
-| 5-6 | Lifecycle Finalization & PR | Audit, `/sync`, PR handoff | PM |
+| 5-6 | Lifecycle Finalization & PR | Audit, `/sync` (dispatched to `automation-engineer`), landing check, PR handoff | PM |
 
 ---
 
@@ -141,6 +145,15 @@ PM (Phase 0: triage + scope)
 3. **Client sign-off gates** — no phase transition without explicit client approval; compliance findings carry legal/financial risk.
 4. **PR required** — all project changes via `/sync`; never direct push to main.
 <!-- END VARIANT-INJECT -->
+
+---
+
+## Computational Integrity
+
+All numeric outputs in deliverables (aggregations, statistics, percentages, metrics) must be computed by executed code (bun/TypeScript scripts) — never by the AI performing arithmetic directly. High-precision or safety-critical domains (Class A: aerospace, precision control, regulated finance) require validated external tools. See `docs/context.md` § Computational Integrity Standards for the full policy; label AI estimates **approximate**.
+
+---
+
 
 ## File Organization Policy
 
@@ -203,6 +216,11 @@ PM owns the composition of this project's agent team and rules on skill changes.
 - **Enforcement**: governance, not code — decision records capture the judgment trail, and the change audits catch structural drift. Full decision: ADR-0080 in the workspace root `docs/adr/`.
 <!-- COMMON-CONTEXT:END -->
 
+---
+
+*Created 2026-08-08 as part of Phase A scaffold. See `_ORIGIN.md` for provenance.*
+
+*co-export.context.md version: 1.4 — Status line corrected beta → stable (graduation context-sync follow-up: the v1.3 pass registered the mirror rows but missed this line) (2026-11-30); previous: 1.3 — platform lifecycle mirror rows registered (stable graduation context-sync fix) (2026-11-30); previous: 1.2 — Phase 5-6 finalization wording: `/sync` is dispatched to `automation-engineer`; previous: 1.1 — added canonical section structure (Tool Stack, Scripts, Git/PR Workflow, File Organization Policy, Domain Rules), closed VARIANT-INJECT tag, removed redundant Variant-Specific PM Configuration block*
 <!-- COMMON-CONTEXT:START -->
 This project follows the coding standards in the key-rules list below.
 
@@ -214,10 +232,6 @@ Key rules:
 <!-- COMMON-CONTEXT:END -->
 
 ---
-
-*Created 2026-08-08 as part of Phase A scaffold. See `_ORIGIN.md` for provenance.*
-
-*co-export.context.md version: 1.1 — added canonical section structure (Tool Stack, Scripts, Git/PR Workflow, File Organization Policy, Domain Rules), closed VARIANT-INJECT tag, removed redundant Variant-Specific PM Configuration block*
 
 ## Template Provenance
 

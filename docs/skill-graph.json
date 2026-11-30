@@ -35,7 +35,7 @@
       "name": "customs-duty-drawback-specialist",
       "scope": "root",
       "capability": "customs-duty-drawback-specialist",
-      "content_hash": "3d22df2644d244dc",
+      "content_hash": "6eaccc6bf51a0094",
       "version": "1.1.1",
       "mirrors": [
         "agents/customs-duty-drawback-specialist.md"
@@ -61,7 +61,7 @@
       "name": "export-control-compliance-specialist",
       "scope": "root",
       "capability": "export-control-compliance-specialist",
-      "content_hash": "bd0e991736fdeb60",
+      "content_hash": "3bc21fea6615eb64",
       "version": "1.1.1",
       "mirrors": [
         "agents/export-control-compliance-specialist.md"
@@ -74,7 +74,7 @@
       "name": "foreign-regulatory-intelligence-analyst",
       "scope": "root",
       "capability": "foreign-regulatory-intelligence-analyst",
-      "content_hash": "c8ce216eccd7dcb1",
+      "content_hash": "0def719b03a44a55",
       "version": "1.1.1",
       "mirrors": [
         "agents/foreign-regulatory-intelligence-analyst.md"
@@ -87,7 +87,7 @@
       "name": "fta-origin-analyst",
       "scope": "root",
       "capability": "fta-origin-analyst",
-      "content_hash": "c1d597c75d964c2a",
+      "content_hash": "e016c20d5aefef63",
       "version": "1.1.2",
       "mirrors": [
         "agents/fta-origin-analyst.md"
@@ -100,7 +100,7 @@
       "name": "halal-certification-specialist",
       "scope": "root",
       "capability": "halal-certification-specialist",
-      "content_hash": "142ba13907aaac50",
+      "content_hash": "6b3c4f7e5df23f2b",
       "version": "1.1.1",
       "mirrors": [
         "agents/halal-certification-specialist.md"
@@ -113,7 +113,7 @@
       "name": "hs-classification-specialist",
       "scope": "root",
       "capability": "hs-classification-specialist",
-      "content_hash": "e16ce0b9d607ff56",
+      "content_hash": "7fe9fcd7e1c0ad13",
       "version": "1.2.1",
       "mirrors": [
         "agents/hs-classification-specialist.md"
@@ -139,7 +139,7 @@
       "name": "logistics-coordinator",
       "scope": "root",
       "capability": "logistics-coordinator",
-      "content_hash": "9d1eb91bb3421301",
+      "content_hash": "203f43e42f2c41ff",
       "version": "1.2.1",
       "mirrors": [
         "agents/logistics-coordinator.md"
@@ -152,7 +152,7 @@
       "name": "market-entry-strategist",
       "scope": "root",
       "capability": "market-entry-strategist",
-      "content_hash": "702adcec990df12c",
+      "content_hash": "dad442070a604e6e",
       "version": "1.1.1",
       "mirrors": [
         "agents/market-entry-strategist.md"
@@ -191,7 +191,7 @@
       "name": "trade-documentation-specialist",
       "scope": "root",
       "capability": "trade-documentation-specialist",
-      "content_hash": "7d4d13a9d7bacf87",
+      "content_hash": "1ffdc569a6cdec37",
       "version": "1.2.1",
       "mirrors": [
         "agents/trade-documentation-specialist.md"
@@ -864,7 +864,7 @@
       "name": "k-opendata",
       "scope": "root",
       "capability": "k-opendata",
-      "content_hash": "dbbaa0ce3fb9407b",
+      "content_hash": "9a7fbbb322def552",
       "version": "1.2.3",
       "mirrors": [
         "skills/k-opendata/SKILL.md",
@@ -882,7 +882,7 @@
       "name": "landed-cost-calculation",
       "scope": "root",
       "capability": "landed-cost-calculation",
-      "content_hash": "ee562f3763c2c51b",
+      "content_hash": "4cc9ee60fa091d38",
       "version": "1.0.0",
       "mirrors": [
         "skills/landed-cost-calculation/SKILL.md",
