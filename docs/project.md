@@ -6,8 +6,8 @@
 
 ## Project Overview
 
-- **Description**: TODO(project-overview): [One-sentence description of what this project does and who it's for.]
-- **Type**: TODO(project-overview): [TBD] — web | cli | api | mcp
+- **Description**: Import/export trade consulting variant for AI-assisted cross-border trade engagements, with specialized agents covering HS classification, FTA/origin determination, export control and sanctions screening, customs duty drawback, foreign regulatory intelligence, halal certification, logistics coordination (Incoterms), trade documentation, and market entry strategy.
+- **Type**: cli
 - **Status**: Active development
 
 ---
