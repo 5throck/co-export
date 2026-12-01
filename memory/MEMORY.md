@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-12-02](2026-12-02.md) | fix(scripts): point test script at test-runner all (T-20261202-002) |
 | [2026-12-01](2026-12-01.md) | chore(scripts): workspace sync (5 files) |
 | [2026-11-30](2026-11-30.md) | chore(deps): enable Dependabot version updates — bun + github-actions ecosystems, weekly (fleet uniformity with the dynamic/dependabot repos) |
 | [2026-11-29](2026-11-29.md) | upgrade template to 0.32.2 |
@@ -11,7 +12,7 @@
 | [2026-11-27](2026-11-27.md) | chore(skills): workspace sync — delivery wave 3 (8 adjudicated skill rows + script bumps) |
 | [2026-11-26](2026-11-26.md) | chore(scripts): workspace sync (16 files) |
 | [2026-11-25](2026-11-25.md) | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-013 family) |
-| [2026-11-24](2026-11-24.md) | fix(agents): regenerate .claude/agents/pm.md mirror to registry-resolved projection v1.3.0 (T-20261124-002) |
+| 2026-11-24 | fix(agents): regenerate .claude/agents/pm.md mirror to registry-resolved projection v1.3.0 (T-20261124-002) |
 | 2026-11-19 | chore(upgrade): template 0.30.0 wave delivery (STEP I, dry-run clean) |
 | 2026-11-18 | chore(sync): land 2026-11-10 sweep residue — settings/configs and helpers deletion per provenance audit |
 | 2026-11-10 | chore(skills): remove stale /meeting command stubs (retired 2026-09-26; workspace-root T-20261109-003) |

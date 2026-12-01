@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "AI Workspace - Utility scripts for template maintenance and agent management",
   "scripts": {
-    "test": "bun scripts/test-runner.ts integration",
+    "test": "bun scripts/test-runner.ts all",
     "test:unit": "bun scripts/test-runner.ts unit",
     "test:e2e": "bun scripts/test-runner.ts scenarios",
     "test:full": "bun scripts/test-runner.ts scenarios && bun scripts/test-runner.ts integration && bun scripts/test-runner.ts unit",
