@@ -44,7 +44,6 @@
 | 2026-09-27 | chore(upgrade): template sync v0.7.0 (auto-release 2026-09-27) |
 | 2026-09-26 | feat(agents): W4 thin-dispatcher conversion — §3/§4/§5 bodies to governance references, docs/governance/agents/ delivered (ADR-0090) |
 | 2026-09-25 | chore(upgrade): template sync 2026-09-25 — deliver audit helper chain (Design Gate repair) |
-| [2026-09-23](2026-09-23.md) | chore(deps): bump dependency carets and refresh lockfile |
 | 2026-09-23 | chore(deps): bump dependency carets and refresh lockfile |
 | 2026-09-22 | chore: fleet resync completion — upgrade wave + PM tier fix |
 | 2026-09-21 | fix(skills): complete handbook v0.6.0 delivery — Korean reference files |
@@ -52,9 +51,6 @@
 | 2026-09-16 | chore: sync template content — managed-block fix, mirror catch-up, validator refresh (2026-09-16 fleet resync) |
 | 2026-09-15 | chore(upgrade): sync template infrastructure to v0.6.0 |
 | 2026-09-13 | chore: sync template governance updates (ADR-0078 LLM work routing policy) |
-| [2026-09-12](2026-09-12.md) | chore: upgrade template to v0.6.0 (project-resync) |
-| [2026-09-06](2026-09-06.md) | chore: upgrade template to 0.6.0 |
-| [2026-09-03](2026-09-03.md) | chore: initial commit of co-export project scaffold |
 
 ## Meetings
 
