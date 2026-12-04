@@ -4,21 +4,24 @@ Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — thi
 
 - Variant: co-export
 - Template: 0.32.2 → 0.32.2
-- Delivered: 53 file(s) at 2026-11-30T23:32:42.858Z
+- Delivered: 58 file(s) at 2026-12-04T14:31:54.452Z
 
 ### Delivery footprint
 
-- scripts/ — 45 file(s)
-- docs/ — 4 file(s)
+- scripts/ — 27 file(s)
+- docs/ — 6 file(s)
+- .claude/ — 4 file(s)
+- skills/ — 4 file(s)
+- .agents/ — 3 file(s)
+- .codex/ — 3 file(s)
+- .gemini/ — 3 file(s)
 - (root) — 3 file(s)
+- .hermes/ — 3 file(s)
 - .github/ — 1 file(s)
+- agents/ — 1 file(s)
 
 ### Decisions
 
-- INFO: 173 / WARN: 106 / ERROR: 2
-
-**Unresolved ERROR dispositions** (CONFLICT/TOMBSTONED: delivery skipped, project copy preserved; BEHAVIOR_REGRESSION: delivered, new sibling-test failure):
-- `scripts/generate-skill-graph.ts` (SYNC_IF_NEWER: scripts/) — equal-version drift with no provenance (project-evolved since the last delivery) — CONFLICT disposition: restore SKIPPED, project copy preserved (a content change must bump the version template-side; re-run with --disposition adopt-template[=glob] to take the template copy)
-- `scripts/lib/skill-graph-compat.ts` (SYNC_IF_NEWER: scripts/) — project-evolved since the last delivery AND template changed — CONFLICT disposition: delivery SKIPPED, project copy preserved
+- INFO: 165 / WARN: 106 / ERROR: 0
 
 _Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution; ERROR dispositions block auto-E5 until resolved)._

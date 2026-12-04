@@ -146,8 +146,6 @@ PM (Phase 0: triage + scope)
 4. **PR required** — all project changes via `/sync`; never direct push to main.
 <!-- END VARIANT-INJECT -->
 
----
-
 ## File Organization Policy
 
 ### Recommended Folder Structure (co-export)
