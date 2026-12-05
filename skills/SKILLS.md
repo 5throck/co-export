@@ -61,7 +61,7 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `meeting-facilitation` | 1.6.0 | active | pm | 2026-11-21 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
-| `project-review` | 1.3.3 | active | pm | 2026-10-08 | — | — |
+| `project-review` | 1.3.4 | active | pm | 2026-10-08 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `roo-qualification-worksheet` | 1.0.0 | active | fta-origin-analyst | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `script-lifecycle-manager` | 1.2.3 | active | pm | 2026-11-26 | — | — |

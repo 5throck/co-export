@@ -47,7 +47,7 @@
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
-| `root/project-review` | L3 | 1.3.3 | — | — | — | — | — |
+| `root/project-review` | L3 | 1.3.4 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/roo-qualification-worksheet` | L3 | 1.0.0 | root/fta-origin-analyst | — | root/halal-certification-workflow (follows) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.3 | root/automation-engineer | — | — | — | — |
