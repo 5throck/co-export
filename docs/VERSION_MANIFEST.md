@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-12-04T14:31:57.071Z
+**Generated**: 2026-12-05T05:56:11.722Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -31,7 +31,7 @@
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | claude-haiku-5-5 | 2026-11-10 |
 | market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-11-26 |
+| pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-12-04 |
 | public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 
