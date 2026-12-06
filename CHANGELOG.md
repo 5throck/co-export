@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 
 ## [Unreleased]
+- **[2026-12-06]**: chore(upgrade): template sync v0.32.2 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.32.2)
+
 - **[2026-12-02]**: docs(project): fill `docs/project.md` Description and Type (`cli`) scaffold placeholders (T-20261202-003).
 - **[2026-12-02]**: fix(scripts): point `package.json` `test` at `bun scripts/test-runner.ts all` instead of the empty integration suite (T-20261202-002).
 - **[2026-12-01]**: **Added**: `test-suites.json` — ADR-0106 project-owned test manifest (T-20261129-007 fleet adoption sweep; PM ruling: declared = discovered today, no behavior change). Empty declared-suite set: the repo's real layout is exactly the fleet baseline (flat `scripts/tests/*.test.ts`) plus, where present, the auto-run builtin `unit` (`tests/unit`), so `bun scripts/test-runner.ts all` now provably discovers every real test and fails closed on regressions.
