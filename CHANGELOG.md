@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 
 ## [Unreleased]
+- **[2026-12-06]**: chore(upgrade): template sync v0.33.0 (17 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.33.0)
+
 - **[2026-12-06]**: chore(upgrade): template sync v0.32.2 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.32.2)
 
 - **[2026-12-02]**: docs(project): fill `docs/project.md` Description and Type (`cli`) scaffold placeholders (T-20261202-003).
