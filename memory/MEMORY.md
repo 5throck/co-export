@@ -4,13 +4,14 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-12-09](2026-12-09.md) | chore(scripts): workspace sync (83 files) |
 | [2026-12-08](2026-12-08.md) | chore(delivery): add scripts/lib/spec-record-gates.ts v1.0.0 with its SCRIPTS.md row (T-20261207-006 delivery follow-up) |
 | [2026-12-07](2026-12-07.md) | chore(delivery): add scripts/battery.ts v1.2.0 and its SCRIPTS.md row (T-20261206-008) |
 | [2026-12-06](2026-12-06.md) | chore(scripts): workspace sync (11 files) |
 | [2026-12-05](2026-12-05.md) | chore(codex): increase project instruction limit |
 | [2026-12-04](2026-12-04.md) | chore(upgrade): template upgrade wave 2026-12-04 (adopt-template dispositions) |
 | [2026-12-02](2026-12-02.md) | fix(scripts): point test script at test-runner all (T-20261202-002) |
-| [2026-12-01](2026-12-01.md) | chore(scripts): workspace sync (5 files) |
+| 2026-12-01 | chore(scripts): workspace sync (5 files) |
 | 2026-11-30 | chore(deps): enable Dependabot version updates — bun + github-actions ecosystems, weekly (fleet uniformity with the dynamic/dependabot repos) |
 | 2026-11-29 | upgrade template to 0.32.2 |
 | 2026-11-28 | chore: upgrade template to 0.31.0 - nightly sync wave 2026-11-28 (core scripts + common skills mirrors) |
