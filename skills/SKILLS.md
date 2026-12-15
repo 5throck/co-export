@@ -42,7 +42,7 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `fta-origin-determination` | 1.0.0 | active | fta-origin-analyst | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
 | `halal-certification-workflow` | 1.0.0 | active | halal-certification-specialist | 2026-08-16 | — | Added by fleet resync reconcile backfill (2026-09-22) |
-| `handbook` | 0.6.2 | active | pm | 2026-09-20 | — | Added by fleet resync reconcile backfill (2026-09-22) |
+| `handbook` | 0.8.0 | active | pm | 2026-12-14 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `hs-classification-workflow` | 1.0.1 | active | hs-classification-specialist | 2026-08-25 | — | Added by fleet resync reconcile backfill (2026-09-22) |
 | `i18n-audit` | 1.0.2 | active | i18n-specialist | 2026-11-19 | — | Added by fleet resync reconcile backfill (2026-09-22) |
@@ -69,7 +69,7 @@ See [`agents/README.md`](../agents/README.md) for the full workflow and agent ha
 | `skill-lifecycle-manager` | 1.5.2 | active | pm | 2026-11-27 | — | Skill Request Workflow (agent-initiated, PM-approved) + Deprecation & Removal |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
-| `sync` | 1.12.0 | active | automation-engineer | 2026-12-06 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `sync` | 1.13.2 | active | automation-engineer | 2026-12-14 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `trade-documentation-checklist` | 1.0.0 | active | trade-documentation-specialist | 2026-08-08 | — | Added by fleet resync reconcile backfill (2026-09-22) |
