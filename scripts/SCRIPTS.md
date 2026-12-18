@@ -68,14 +68,14 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `cleanup-completed-md.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `clear-pm-approval.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `compile-tokens.ts` | L0 | 1.3.0 | active | —| —| L0+L1 | —|
-| `dev-sync.ts` | L0 | 1.67.1 | active | —| —| L0+L1 | —|
+| `dev-sync.ts` | L0 | 1.67.2 | active | —| —| L0+L1 | —|
 | `dispatch-parallel.ts` | L0 | 1.1.2 | active | —| —| L0+L1 | —|
 | `dispatch-serial.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `dispatch.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `gen-pr-body.ts` | L0 | 1.2.1 | active | —| —| L0+L1 | —|
 | `generate-ide-rules.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `generate-skill-graph.ts` | L0 | 2.3.2 | active | v2.3.0 (2026-11-30, U-20261130-003 — spec docs/designs/2026-11-30-skillgraph-hash-platform-independence-design.md): resolveVariantName reads variant.json's `name` field (basename(ROOT) keyed the S2 compensation slug on a checkout-directory artifact and silently no-opped it in fresh worktrees — this PR's Documentation Audit drift class); every output-affecting sort now uses exported compareCodeUnit and discovery scans sort entries, making regenerated projections byte-stable across OS/ICU/filesystem iteration orders. —| —| L0+L1 | —|
-| `generate-version-manifest.ts` | L0 | 1.15.0 | active | —| —| L0+L1 | —|
+| `generate-version-manifest.ts` | L0 | 1.16.0 | active | —| —| L0+L1 | —|
 | `handbook/apply-handbook-theme.ts` | L0 | 1.3.0 | active | — | — | common | — |
 | `handbook/build-search-index.ts` | L0 | 1.0.0 | active | — | — | common | — |
 | `handbook/check-a11y.ts` | L0 | 1.0.1 | active | — | — | common | — |
@@ -121,7 +121,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `lib/pipeline-state.ts` | L0 | 1.2.1 | active | —| —| L0+L1 | —|
 | `lib/platform-context.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `lib/ssrf.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
-| `lifecycle-sync-audit.ts` | L0 | 1.27.1 | active | —| —| L0+L1 | —|
+| `lifecycle-sync-audit.ts` | L0 | 1.27.2 | active | —| —| L0+L1 | —|
 | `md-to-ooxml.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `qa-gate.ts` | L0 | 1.3.0 | active | —| —| L0+L1 | —|
 | `readme-lifecycle-audit.ts` | L0 | 1.1.1 | active | —| —| L0+L1 | —|

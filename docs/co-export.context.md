@@ -242,6 +242,6 @@ Key rules:
 
 ## Template Provenance
 
-- **Template-Version**: 0.34.0
+- **Template-Version**: 0.35.1
 - **Template-Variant**: co-export
 - **Target-Jurisdiction**: KR
