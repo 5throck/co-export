@@ -19,21 +19,21 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
-| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| fta-origin-analyst | agents/fta-origin-analyst.md | high | claude-opus-5-5 | 2026-11-10 |
-| halal-certification-specialist | agents/halal-certification-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| hs-classification-specialist | agents/hs-classification-specialist.md | high | claude-opus-5-5 | 2026-11-10 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| customs-duty-drawback-specialist | agents/customs-duty-drawback-specialist.md | high | claude-opus-5-6 | 2026-11-10 |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| export-control-compliance-specialist | agents/export-control-compliance-specialist.md | high | claude-opus-5-6 | 2026-11-10 |
+| foreign-regulatory-intelligence-analyst | agents/foreign-regulatory-intelligence-analyst.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| fta-origin-analyst | agents/fta-origin-analyst.md | high | claude-opus-5-6 | 2026-11-10 |
+| halal-certification-specialist | agents/halal-certification-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| hs-classification-specialist | agents/hs-classification-specialist.md | high | claude-opus-5-6 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 | logistics-coordinator | agents/logistics-coordinator.md | low | claude-haiku-5-5 | 2026-11-10 |
-| market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | claude-sonnet-5-5 | 2026-12-21 |
-| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| market-entry-strategist | agents/market-entry-strategist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| pm | agents/pm.md | medium | claude-sonnet-5-6 | 2026-12-21 |
+| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| trade-documentation-specialist | agents/trade-documentation-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 
 ---
 
