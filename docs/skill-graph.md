@@ -282,7 +282,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-26), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-27), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (55): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/ci-triage, root/customs-duty-drawback-workflow, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/export-control-screening, root/finishing-a-development-branch, root/foreign-regulation-monitoring, root/fta-origin-determination, root/gateguard, root/graft, root/halal-certification-workflow, root/handbook, root/handbook-sync-audit, root/hs-classification-workflow, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/landed-cost-calculation, root/logistics-coordination, root/market-entry-strategy, root/meeting-facilitation, root/org-readiness-assessment, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis … and 15 more
