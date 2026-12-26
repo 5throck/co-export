@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: 402acc74681133337bb885737a460cffaff005ff2b0839d7f967da6e00a434df
+content_hash: 192da0ec92b53f923225489022bf2d11ddc41a784275a1180cbb9a1e4927bec6
 ---
 
 # co-export
@@ -163,4 +163,20 @@ Promotion criteria are defined by the workspace-level `scripts/helpers/variant-g
 
 ---
 
-*Last Updated: 2026-11-29*
+*Last Updated: 2026-12-27*
+
+<!-- COMMON-DISCLAIMER:START sha256=e6f3ca246d9f -->
+### Responsibility and Disclaimer
+
+The workspace template used here is a tool. Its outputs support decisions. They are not professional advice.
+
+The individual or company that adopts the template is responsible for:
+
+- how the template and its outputs are used
+- how data is collected, stored, processed and shared
+- compliance with applicable laws and regulations
+- the permits and licenses that its activities need
+- every decision made with or without its outputs
+
+Warranty and liability terms are in the LICENSE file.
+<!-- COMMON-DISCLAIMER:END -->
