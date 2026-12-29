@@ -38,14 +38,14 @@
     "typescript": "^7.1.2"
   },
   "dependencies": {
-    "js-yaml": "^5.6.1"
+    "js-yaml": "^5.6.2"
   },
   "engines": {
     "bun": ">=1.0.0"
   },
   "workspace-scripts": true,
   "overrides": {
-    "hono": ">=4.12.25",
+    "hono": ">=4.13.26",
     "esbuild": ">=0.28.1"
   }
 }
